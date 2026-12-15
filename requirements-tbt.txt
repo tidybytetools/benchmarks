@@ -1,0 +1,8 @@
+# Tidy Byte Tools: the published releases buyers actually install
+json-repair-lite
+doc2md-lite
+pdf-table-pull-lite
+md-chunk-lite
+html-table-lite @ git+https://github.com/tidybytetools/html-table-lite
+email-check-lite @ git+https://github.com/tidybytetools/email-check-lite
+phone-format-lite @ git+https://github.com/tidybytetools/phone-format-lite

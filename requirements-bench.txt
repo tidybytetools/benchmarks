@@ -1,0 +1,28 @@
+# Competitors (pinned by the lock step in CI; versions are recorded in results.json)
+json_repair
+demjson3
+unstructured[pdf]
+docling
+pymupdf4llm
+pymupdf
+markitdown[pdf]
+camelot-py
+pdfplumber
+pypdf
+langchain-text-splitters
+llama-index-core
+pandas
+lxml
+html5lib
+beautifulsoup4
+recordlinkage
+email-validator
+dnspython
+# Corpus + harness
+reportlab
+pillow
+psutil
+markdown
+tiktoken
+phonenumbers
+python-dateutil

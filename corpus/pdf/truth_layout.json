@@ -1,0 +1,238 @@
+{
+ "L1-two-column": {
+  "order": [
+   "Section01",
+   "Section02",
+   "Section03",
+   "Section04",
+   "Section05",
+   "Section06",
+   "Section07",
+   "Section08",
+   "Section09",
+   "Section10"
+  ],
+  "body": [
+   "Field notes on quiet harbors",
+   "Section01 Timber harbor stone pixel falcon canyon cinder meadow walnut nectar orbit quiver. Glacier maple stone orbit signal canyon lemon raven stone oyster ember zephyr. Umber yarrow nectar dune canyon hazel quiver pixel river quartz yarrow glacier.",
+   "Section02 Marble pixel velvet signal marble meadow orbit beacon meadow prairie prairie raven. Garden maple island nectar harbor beacon orbit oyster ledger timber summit anchor. Pepper ember zephyr lantern maple violet canyon ledger orbit canyon meadow beacon.",
+   "Section03 Pixel island timber anchor quartz anchor prairie signal violet pixel yarrow walnut. Umber lantern raven timber quartz nectar falcon quartz island beacon pixel timber. Yarrow oyster canyon walnut thunder copper canyon maple thunder cobalt pixel lantern.",
+   "Section04 Signal pepper zephyr thunder signal umber kettle cobalt umber island velvet garden. Cinder falcon oyster nectar garden quiver glacier quiver cobalt anchor canyon cinder. Lemon kettle orbit copper harbor velvet timber quartz walnut glacier raven lantern.",
+   "Section05 Beacon beacon raven island mosaic garden oyster river walnut harbor walnut nectar. Pixel umber marble harbor ledger glacier quartz island river garden lemon willow. Lemon meadow timber saddle timber lemon raven ember velvet anchor quartz nectar.",
+   "Section06 Mosaic river raven thunder kettle stone harbor anchor saddle falcon copper falcon. Pepper orbit orbit kettle lantern nectar cinder cinder violet juniper oyster quartz. Garden mosaic raven glacier signal nectar yarrow ember zephyr saddle cobalt violet.",
+   "Section07 Umber anchor hazel mosaic hazel harbor falcon canyon lantern marble stone quiver. Oyster canyon quiver canyon river lantern zephyr timber copper canyon lantern maple. Marble lantern lemon falcon pixel violet kettle signal nectar cinder pepper pepper.",
+   "Section08 Juniper falcon juniper dune ember meadow meadow violet glacier prairie glacier dune. Island copper walnut umber umber meadow copper cobalt marble meadow falcon ember. Ember nectar hazel cinder glacier willow pixel island falcon lantern hazel oyster.",
+   "Section09 Meadow copper umber nectar river orbit falcon quartz dune kettle juniper signal. Cobalt copper quartz beacon river beacon garden island ledger glacier yarrow oyster. Violet zephyr kettle velvet ember ledger signal copper quiver nectar copper thunder.",
+   "Section10 Copper copper quiver juniper lemon mosaic quartz copper lemon orbit willow lantern. Raven lantern walnut falcon cobalt harbor pepper falcon quiver raven maple summit. Orbit dune violet quiver pepper mosaic thunder garden signal violet zephyr thunder."
+  ]
+ },
+ "L2-merged-cells": {
+  "tables": [
+   [
+    [
+     "Region",
+     "Sales",
+     "Sales",
+     "Staff"
+    ],
+    [
+     "Region",
+     "2025",
+     "2026",
+     "Staff"
+    ],
+    [
+     "North",
+     "120",
+     "135",
+     "14"
+    ],
+    [
+     "North",
+     "98",
+     "101",
+     "9"
+    ],
+    [
+     "West",
+     "77",
+     "90",
+     "11"
+    ]
+   ]
+  ],
+  "span_cells": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    0
+   ]
+  ]
+ },
+ "L3-borderless": {
+  "tables": [
+   [
+    [
+     "Product",
+     "Units",
+     "Price",
+     "Region"
+    ],
+    [
+     "Item A",
+     "245",
+     "34.60",
+     "East"
+    ],
+    [
+     "Item B",
+     "688",
+     "83.48",
+     "West"
+    ],
+    [
+     "Item C",
+     "324",
+     "97.19",
+     "East"
+    ],
+    [
+     "Item D",
+     "470",
+     "80.82",
+     "East"
+    ],
+    [
+     "Item E",
+     "76",
+     "69.37",
+     "North"
+    ],
+    [
+     "Item F",
+     "272",
+     "17.54",
+     "East"
+    ],
+    [
+     "Item G",
+     "251",
+     "48.46",
+     "East"
+    ],
+    [
+     "Item H",
+     "449",
+     "70.48",
+     "North"
+    ],
+    [
+     "Item I",
+     "827",
+     "84.77",
+     "East"
+    ],
+    [
+     "Item J",
+     "684",
+     "71.48",
+     "North"
+    ]
+   ]
+  ],
+  "span_cells": []
+ },
+ "L4-headers-footers": {
+  "body": [
+   "Section20 Yarrow velvet nectar maple anchor quiver oyster velvet glacier cinder maple saddle. Anchor maple prairie signal walnut falcon violet meadow prairie oyster dune summit. Velvet falcon quartz willow dune stone willow marble dune violet falcon pixel. Quartz yarrow meadow beacon maple juniper canyon ember island prairie saddle canyon.",
+   "Section21 Canyon stone violet ember cobalt marble pixel lantern pixel prairie umber lemon. Cobalt walnut nectar marble stone harbor garden willow quiver garden maple meadow. Raven glacier prairie thunder glacier raven lemon harbor beacon pepper ember garden. Maple zephyr glacier river mosaic nectar walnut violet ember anchor glacier lantern.",
+   "Section22 Violet marble summit thunder violet harbor saddle lemon saddle violet dune thunder. Cobalt yarrow ledger oyster cinder ember dune violet beacon walnut willow summit. Pepper saddle cobalt oyster river saddle ledger signal glacier quiver raven umber. Thunder island hazel hazel walnut signal lemon juniper quartz violet orbit ledger.",
+   "Section23 Lemon violet timber summit marble orbit falcon walnut saddle canyon ember velvet. Stone maple falcon juniper summit lantern island dune timber pepper ember zephyr. Yarrow beacon kettle cobalt falcon velvet umber yarrow river meadow glacier canyon. Willow yarrow mosaic island copper oyster falcon harbor island cinder island violet.",
+   "Section24 Mosaic oyster raven thunder hazel summit lemon glacier oyster hazel quartz juniper. Hazel garden falcon timber pixel mosaic kettle timber falcon pixel hazel lantern. Zephyr ledger falcon pixel marble thunder nectar orbit cinder velvet canyon beacon. Yarrow velvet zephyr signal lantern dune dune marble nectar island dune copper.",
+   "Section25 Signal dune beacon quiver yarrow stone pepper beacon juniper river prairie saddle. Beacon dune nectar nectar raven canyon kettle canyon pixel glacier kettle stone. Beacon marble violet walnut cobalt quartz island cinder summit nectar stone cobalt. Quiver pepper violet stone orbit umber glacier cinder island willow copper garden.",
+   "Section26 Beacon thunder signal island thunder marble beacon pixel dune garden orbit juniper. Stone nectar copper prairie canyon umber lantern umber maple stone falcon ember. Stone summit velvet falcon cinder juniper violet harbor pepper signal island yarrow. Garden anchor quartz raven raven zephyr harbor quartz saddle meadow quiver stone.",
+   "Section27 Saddle pepper walnut beacon cobalt zephyr ember lantern quiver yarrow timber falcon. Meadow yarrow saddle walnut raven harbor pepper maple prairie nectar glacier violet. Anchor lantern lemon umber marble river dune kettle meadow glacier anchor timber. Island zephyr velvet glacier willow mosaic umber pixel summit nectar juniper island.",
+   "Section28 Glacier quiver pixel thunder falcon orbit pixel hazel falcon island pepper summit. Violet beacon marble stone kettle thunder willow kettle signal prairie garden marble. Pixel raven yarrow pixel oyster river mosaic ember orbit falcon dune kettle. Oyster falcon yarrow juniper umber zephyr kettle hazel stone orbit ledger canyon.",
+   "Section29 Cobalt yarrow falcon saddle violet quiver anchor juniper oyster mosaic prairie glacier. Oyster marble prairie yarrow island pixel saddle garden canyon harbor ember thunder. Harbor nectar yarrow willow ember signal juniper pixel quiver mosaic raven ledger. Meadow ember ledger canyon anchor willow saddle river zephyr nectar cinder pixel.",
+   "Section30 Maple copper oyster ledger yarrow cinder timber kettle meadow river pepper ledger. Juniper juniper hazel marble willow copper garden juniper harbor lantern cobalt kettle. Lantern pepper timber walnut copper velvet velvet pepper saddle orbit falcon harbor. Oyster dune raven raven summit canyon mosaic beacon hazel hazel saddle quiver.",
+   "Section31 Glacier saddle pepper summit copper summit meadow signal timber signal garden violet. Orbit quartz falcon willow oyster lantern quartz river dune hazel yarrow raven. Juniper ledger maple canyon ledger zephyr ledger yarrow island lantern walnut canyon. Garden timber quiver violet ember glacier harbor nectar canyon umber velvet pixel.",
+   "Section32 Velvet lantern copper quartz saddle raven pepper ledger hazel harbor island yarrow. Saddle yarrow cobalt pixel lemon nectar kettle hazel orbit raven maple glacier. Thunder raven garden stone orbit canyon walnut pepper quiver stone walnut pixel. Pepper maple willow juniper mosaic umber hazel pixel willow quiver glacier timber.",
+   "Section33 Kettle orbit juniper prairie dune marble thunder violet meadow quartz marble dune. Yarrow kettle ledger violet cobalt oyster maple island orbit thunder garden thunder. Harbor cobalt lemon river violet nectar island dune copper ember mosaic anchor. Summit kettle timber hazel copper signal pixel oyster cinder ledger hazel yarrow.",
+   "Section34 Kettle harbor stone timber raven falcon zephyr quartz saddle oyster river oyster. Dune orbit canyon harbor island harbor umber velvet kettle zephyr ledger lemon. Zephyr pixel dune juniper juniper falcon island oyster velvet beacon ember raven. Lemon cinder lantern pixel dune marble lemon pixel river ledger saddle quiver.",
+   "Section35 Quiver violet kettle velvet hazel nectar juniper prairie marble oyster nectar beacon. Island thunder ember yarrow falcon pepper beacon canyon dune maple thunder juniper. Zephyr beacon beacon violet umber velvet kettle maple cinder lemon quiver marble. Meadow hazel meadow mosaic island river velvet dune umber velvet lantern juniper.",
+   "Section36 Garden marble summit yarrow cobalt umber orbit marble walnut nectar beacon thunder. Timber zephyr kettle nectar maple summit lantern falcon timber walnut ledger canyon. Orbit glacier meadow timber zephyr meadow hazel quartz yarrow saddle stone maple. Thunder copper ledger prairie anchor glacier velvet falcon mosaic dune pepper walnut.",
+   "Section37 Willow quartz willow orbit summit beacon summit walnut falcon kettle quiver velvet. Canyon island timber garden island garden violet river island ledger walnut nectar. Quartz lantern hazel prairie quiver saddle timber glacier yarrow garden island saddle. Ember beacon juniper meadow falcon beacon pepper prairie pepper ledger yarrow ledger.",
+   "Section38 Stone violet cobalt pixel river pepper walnut copper raven kettle ledger canyon. Raven prairie canyon timber ember summit garden walnut violet walnut cinder timber. Meadow timber umber maple saddle hazel maple quiver anchor cinder orbit ledger. Thunder dune willow ember cinder nectar anchor mosaic lemon pixel quartz garden.",
+   "Section39 Juniper ledger marble harbor island lantern velvet canyon walnut walnut cobalt oyster. Anchor orbit cobalt river garden nectar harbor island anchor walnut walnut garden. Quiver beacon timber anchor meadow walnut canyon juniper stone summit oyster thunder. Summit canyon umber lantern timber island yarrow saddle umber dune harbor cinder.",
+   "Section40 Maple maple saddle kettle harbor meadow falcon nectar cinder beacon island anchor. Violet yarrow nectar dune quiver velvet dune umber meadow kettle summit dune. Pixel maple yarrow anchor signal hazel hazel falcon anchor meadow walnut anchor. Nectar umber prairie copper cobalt pixel ember harbor island orbit violet signal.",
+   "Section41 Umber timber raven stone copper marble falcon cinder pepper signal lantern oyster. Signal quiver signal canyon marble velvet raven river pixel velvet cinder nectar. Garden willow harbor violet stone cinder river prairie falcon quiver thunder stone. Willow garden copper cinder dune mosaic harbor lantern juniper hazel anchor lemon.",
+   "Section42 Quiver meadow hazel lemon canyon summit maple violet mosaic saddle island umber. Stone copper juniper cobalt glacier walnut meadow kettle zephyr hazel lantern orbit. Thunder raven velvet lantern cinder pixel summit timber quiver oyster zephyr thunder. Beacon raven mosaic ledger island lemon raven glacier meadow yarrow harbor umber.",
+   "Section43 Umber oyster signal glacier hazel canyon dune marble island cobalt dune meadow. Thunder glacier thunder violet garden anchor velvet walnut juniper lantern orbit orbit. Orbit glacier meadow anchor cinder oyster copper quiver oyster oyster marble violet. Harbor dune prairie violet glacier copper ledger raven saddle prairie meadow pepper.",
+   "Section44 Lemon signal velvet violet juniper canyon meadow prairie oyster anchor harbor pixel. Pepper canyon glacier oyster summit summit walnut umber oyster stone raven violet. Yarrow pixel stone willow pixel yarrow saddle marble prairie river willow velvet. Pepper violet cobalt lantern velvet timber stone orbit mosaic signal beacon dune.",
+   "Section45 Island marble quartz anchor saddle thunder pepper raven orbit copper velvet quartz. Summit copper walnut orbit pixel hazel violet glacier kettle raven hazel dune. Pixel signal lemon harbor prairie glacier harbor ledger walnut walnut quiver kettle. Mosaic violet saddle maple canyon cobalt raven copper river signal saddle signal.",
+   "Section46 Cinder garden ledger thunder harbor river kettle glacier willow cinder beacon nectar. Zephyr canyon lemon oyster violet prairie lantern cobalt maple glacier stone island. Lantern thunder pepper glacier pepper cobalt zephyr timber dune ledger harbor cobalt. Stone thunder quartz summit island yarrow anchor orbit glacier meadow falcon glacier.",
+   "Section47 Quiver cobalt mosaic orbit cobalt saddle marble canyon marble quartz lantern lemon. Timber harbor mosaic lemon ember prairie prairie umber velvet falcon meadow velvet. Garden ember willow raven velvet umber lantern willow timber kettle island pepper. Quiver hazel walnut pepper umber timber summit thunder timber thunder velvet hazel.",
+   "Section48 Lantern juniper hazel timber saddle pixel quiver copper prairie lemon lantern saddle. Island hazel maple copper anchor ledger lantern umber orbit summit raven lemon. Beacon island quiver oyster maple hazel pepper umber ember thunder raven juniper. Lemon velvet copper hazel meadow marble zephyr orbit lemon umber willow maple.",
+   "Section49 Falcon zephyr hazel hazel mosaic mosaic summit quartz anchor anchor ledger beacon. Dune marble walnut raven copper timber umber marble lantern marble meadow oyster. Walnut beacon ledger garden violet raven velvet marble orbit quiver violet velvet. Prairie saddle umber yarrow violet cobalt cinder raven zephyr orbit saddle oyster."
+  ],
+  "boilerplate": [
+   "NORTHWIND LOGISTICS",
+   "INTERNAL MEMO",
+   "DRAFT",
+   "Page 1",
+   "Page 2",
+   "Page 3"
+  ],
+  "pages": 3
+ },
+ "L5-scanned": {
+  "body": [
+   "Beacon umber marble cinder violet yarrow walnut mosaic orbit.",
+   "Umber violet glacier lemon anchor stone anchor saddle willow.",
+   "Signal marble kettle ember canyon cinder velvet lantern ledger.",
+   "Meadow lemon nectar mosaic maple violet marble summit cinder.",
+   "Raven beacon velvet quartz willow yarrow summit quartz hazel.",
+   "Maple dune anchor walnut falcon hazel summit ledger hazel.",
+   "Canyon nectar falcon saddle juniper ember anchor walnut pepper.",
+   "Hazel island ledger beacon lemon mosaic dune quartz ember.",
+   "Raven cinder garden copper umber juniper anchor oyster meadow.",
+   "Zephyr mosaic harbor ledger orbit quartz pixel hazel lemon.",
+   "Velvet glacier orbit canyon hazel prairie stone dune copper.",
+   "Cobalt lemon anchor falcon beacon orbit anchor canyon stone.",
+   "Thunder meadow zephyr umber marble velvet cinder maple ledger.",
+   "Juniper yarrow cinder zephyr juniper hazel summit river orbit.",
+   "Stone garden signal velvet oyster raven mosaic glacier harbor.",
+   "Ledger falcon saddle harbor copper falcon dune timber summit.",
+   "Island lantern harbor kettle raven nectar stone timber lemon.",
+   "Pepper falcon zephyr velvet ledger glacier river summit prairie."
+  ]
+ },
+ "L6-cid-no-tounicode": {
+  "body": [
+   "Falcon pepper dune willow violet violet orbit mosaic.",
+   "Anchor lantern mosaic nectar lemon lemon oyster stone.",
+   "Beacon juniper maple timber beacon anchor garden stone.",
+   "Prairie lantern prairie falcon violet timber meadow quiver.",
+   "Marble cinder maple prairie nectar marble umber willow.",
+   "Walnut island yarrow juniper timber willow cinder lantern.",
+   "Zephyr island maple ledger ember maple ember maple.",
+   "Thunder saddle lemon cobalt nectar juniper garden maple.",
+   "Umber ember ledger prairie copper umber marble pixel.",
+   "Harbor anchor glacier cobalt hazel beacon marble willow.",
+   "Kettle yarrow kettle anchor mosaic pixel orbit glacier.",
+   "Orbit glacier raven willow nectar ledger thunder meadow."
+  ],
+  "tounicode_removed": 1
+ }
+}

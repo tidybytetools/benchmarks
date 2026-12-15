@@ -1,0 +1,299 @@
+[
+ {
+  "section": "json",
+  "metric": "Broken-JSON cases fixed exactly (type-safe), %",
+  "result": "tie",
+  "tbt_tool": "json-repair-lite (TBT)",
+  "tbt": 92.5,
+  "best_other_tool": "json_repair",
+  "best_other": 92.5
+ },
+ {
+  "section": "json",
+  "metric": "Cold start, seconds",
+  "result": "loss",
+  "tbt_tool": "json-repair-lite (TBT)",
+  "tbt": 0.038,
+  "best_other_tool": "demjson3 (non-strict)",
+  "best_other": 0.022
+ },
+ {
+  "section": "json",
+  "metric": "Peak memory, MB",
+  "result": "loss",
+  "tbt_tool": "json-repair-lite (TBT)",
+  "tbt": 42.3,
+  "best_other_tool": "demjson3 (non-strict)",
+  "best_other": 36.7
+ },
+ {
+  "section": "json",
+  "metric": "2 MB file speed, MB/s",
+  "result": "loss",
+  "tbt_tool": "json-repair-lite (TBT)",
+  "tbt": 1.1,
+  "best_other_tool": "json_repair",
+  "best_other": 2.42
+ },
+ {
+  "section": "json",
+  "metric": "Install size, MB",
+  "result": "loss",
+  "tbt_tool": "json-repair-lite (TBT)",
+  "tbt": 30.7,
+  "best_other_tool": "json_repair",
+  "best_other": 0.2
+ },
+ {
+  "section": "pdf",
+  "metric": "PDF table cells in the right place, %",
+  "result": "loss",
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 92.1,
+  "best_other_tool": "PyMuPDF find_tables",
+  "best_other": 100.0
+ },
+ {
+  "section": "pdf",
+  "metric": "PDF table cell F1",
+  "result": "loss",
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 0.952,
+  "best_other_tool": "PyMuPDF find_tables",
+  "best_other": 1.0
+ },
+ {
+  "section": "pdf",
+  "metric": "Two-column reading order (1 = perfect)",
+  "result": "loss",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 0.6,
+  "best_other_tool": "Docling",
+  "best_other": 1.0
+ },
+ {
+  "section": "pdf",
+  "metric": "Scanned page text found (0-1)",
+  "result": "loss",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 0.0,
+  "best_other_tool": "pymupdf4llm",
+  "best_other": 1.0
+ },
+ {
+  "section": "pdf",
+  "metric": "Broken-font (CID) page text found (0-1)",
+  "result": "tie",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 1.0,
+  "best_other_tool": "pdfplumber",
+  "best_other": 1.0
+ },
+ {
+  "section": "pdf",
+  "metric": "Running headers/footers/watermarks left in",
+  "result": "loss",
+  "tbt_tool": "doc2md-lite --tables text (TBT)",
+  "tbt": 4,
+  "best_other_tool": "Docling",
+  "best_other": 3
+ },
+ {
+  "section": "pdf",
+  "metric": "Cold start, seconds",
+  "result": "tie",
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 0.094,
+  "best_other_tool": "pdfplumber",
+  "best_other": 0.097
+ },
+ {
+  "section": "pdf",
+  "metric": "Peak memory, MB",
+  "result": "tie",
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 59.7,
+  "best_other_tool": "pdfplumber",
+  "best_other": 60.6
+ },
+ {
+  "section": "pdf",
+  "metric": "Files per second",
+  "result": "loss",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 24.52,
+  "best_other_tool": "Camelot stream",
+  "best_other": 60.55
+ },
+ {
+  "section": "pdf",
+  "metric": "Install size, MB",
+  "result": "loss",
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 69.3,
+  "best_other_tool": "pdfplumber",
+  "best_other": 55.2
+ },
+ {
+  "section": "html",
+  "metric": "HTML table cells in the right place, %",
+  "result": "tie",
+  "tbt_tool": "html-table-lite (TBT)",
+  "tbt": 100.0,
+  "best_other_tool": "MarkItDown",
+  "best_other": 99.5
+ },
+ {
+  "section": "html",
+  "metric": "Article text kept (0-1)",
+  "result": "tie",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 1.0,
+  "best_other_tool": "MarkItDown",
+  "best_other": 1.0
+ },
+ {
+  "section": "html",
+  "metric": "Token cut vs raw HTML, %",
+  "result": "win",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 85.4,
+  "best_other_tool": "Docling",
+  "best_other": 82.3
+ },
+ {
+  "section": "html",
+  "metric": "Page clutter kept (menus, cookie bar, footer)",
+  "result": "tie",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 0.0,
+  "best_other_tool": "Unstructured",
+  "best_other": 0.0
+ },
+ {
+  "section": "html",
+  "metric": "Cold start, seconds",
+  "result": "win",
+  "tbt_tool": "html-table-lite (TBT)",
+  "tbt": 0.051,
+  "best_other_tool": "pandas.read_html",
+  "best_other": 0.298
+ },
+ {
+  "section": "html",
+  "metric": "Peak memory, MB",
+  "result": "win",
+  "tbt_tool": "html-table-lite (TBT)",
+  "tbt": 19.4,
+  "best_other_tool": "pandas.read_html",
+  "best_other": 72.7
+ },
+ {
+  "section": "html",
+  "metric": "Install size, MB",
+  "result": "win",
+  "tbt_tool": "html-table-lite (TBT)",
+  "tbt": 0.0,
+  "best_other_tool": "pandas.read_html",
+  "best_other": 97.1
+ },
+ {
+  "section": "chunk",
+  "metric": "Chunks over the 512-token budget, %",
+  "result": "loss",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 24.5,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 0.0
+ },
+ {
+  "section": "chunk",
+  "metric": "Table pieces that lost their column names",
+  "result": "tie",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 0,
+  "best_other_tool": "Unstructured chunk_by_title",
+  "best_other": 0
+ },
+ {
+  "section": "chunk",
+  "metric": "Code pieces cut without fences",
+  "result": "win",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 0,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 10
+ },
+ {
+  "section": "chunk",
+  "metric": "Chunks that keep their heading, %",
+  "result": "tie",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 100.0,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 100.0
+ },
+ {
+  "section": "chunk",
+  "metric": "Tiny chunks (<64 tokens), %",
+  "result": "loss",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 21.6,
+  "best_other_tool": "Unstructured chunk_by_title",
+  "best_other": 3.6
+ },
+ {
+  "section": "chunk",
+  "metric": "Cold start, seconds",
+  "result": "win",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 0.022,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 0.357
+ },
+ {
+  "section": "chunk",
+  "metric": "Peak memory, MB",
+  "result": "win",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 13.1,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 86.3
+ },
+ {
+  "section": "chunk",
+  "metric": "Install size, MB",
+  "result": "win",
+  "tbt_tool": "md-chunk-lite (TBT)",
+  "tbt": 30.5,
+  "best_other_tool": "LangChain header+recursive (tiktoken)",
+  "best_other": 51.2
+ },
+ {
+  "section": "dedupe",
+  "metric": "Duplicates left",
+  "result": "loss",
+  "tbt_tool": "dataset-merge-dedupe (TBT, Apify API)",
+  "tbt": 4,
+  "best_other_tool": "recordlinkage (email+name+phone)",
+  "best_other": 0
+ },
+ {
+  "section": "dedupe",
+  "metric": "Different people wrongly merged",
+  "result": "loss",
+  "tbt_tool": "dataset-merge-dedupe (TBT, Apify API)",
+  "tbt": 6,
+  "best_other_tool": "recordlinkage (email+name+phone)",
+  "best_other": 1
+ },
+ {
+  "section": "phones",
+  "metric": "Phone numbers right (E.164), %",
+  "result": "tie",
+  "tbt_tool": "phone-format-lite (TBT)",
+  "tbt": 100.0,
+  "best_other_tool": "phonenumbers",
+  "best_other": 100.0
+ }
+]

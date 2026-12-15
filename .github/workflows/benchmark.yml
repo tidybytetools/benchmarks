@@ -35,6 +35,8 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-models-${{ hashFiles('requirements.lock.txt') }}
       - name: Install pinned tools
+        env:
+          UV_LINK_MODE: copy   # uv hardlinks from its cache; NLTK refuses hardlinked data files (LlamaIndex failed on one file)
         run: |
           uv venv .venv --python 3.12
           uv pip install --python .venv/bin/python --index-strategy unsafe-best-match \

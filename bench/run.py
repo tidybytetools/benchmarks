@@ -130,12 +130,13 @@ def score_chunk(items, r):
         docs[os.path.basename(path)] = m
         for k in ('chunks', 'over_budget', 'tiny', 'broken_tables', 'broken_code', 'located', 'with_heading'): agg[k] += m[k]
     ms = [d for d in docs.values() if isinstance(d, dict)]
-    if not ms: return {'docs': docs}
+    failed = [k for k, d in docs.items() if not isinstance(d, dict)]
+    if not ms: return {'docs': docs, 'files_failed': len(failed)}
     return {'chunks': agg['chunks'], 'tok_mean': round(statistics.mean(d['tok_mean'] for d in ms), 1), 'tok_max': max(d['tok_max'] for d in ms),
             'tok_std': round(statistics.mean(d['tok_std'] for d in ms), 1), 'over_512_pct': round(100 * agg['over_budget'] / agg['chunks'], 1),
             'tiny_pct': round(100 * agg['tiny'] / agg['chunks'], 1), 'broken_tables': agg['broken_tables'], 'broken_code': agg['broken_code'],
             'heading_kept_pct': round(100 * agg['with_heading'] / max(1, agg['located']), 1), 'coverage': round(min(d['coverage'] for d in ms), 4),
-            'token_ratio': round(statistics.mean(d['token_ratio'] for d in ms), 3), 'docs': docs}
+            'token_ratio': round(statistics.mean(d['token_ratio'] for d in ms), 3), 'docs': docs, 'files_failed': len(failed)}
 
 def score_dedupe(items, r):
     t = json.load(open(f'{C}/csv/truth.json')); rows = t['rows']

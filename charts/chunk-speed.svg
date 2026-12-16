@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: files per second" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: files per second (files/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">80.9</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="94" width="90.4" height="18" rx="3" fill="#2563eb"/>
+<text x="386.4" y="107" font-size="12" fill="#111827">19.3</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="124" width="26.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="322.4" y="137" font-size="12" fill="#111827">5.62</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="154" width="13.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="309.2" y="167" font-size="12" fill="#111827">2.82</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="184" width="9.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="305.9" y="197" font-size="12" fill="#111827">2.11</text>
+</svg>

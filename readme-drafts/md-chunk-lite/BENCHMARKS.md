@@ -1,12 +1,14 @@
 # Benchmarks for md-chunk-lite
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
 - **Markdown chunking for RAG:** Chunking: never cuts a table or a code block (0 broken), and 0.0% of chunks go over 512 tokens. LangChain breaks 20 table pieces and 10 code pieces.
 
 ![chunk-quality](benchmarks/chunk-quality.svg)
 
-![chunk-cold-start](benchmarks/chunk-cold-start.svg)
+![chunk-speed](benchmarks/chunk-speed.svg)
+
+![chunk-memory](benchmarks/chunk-memory.svg)
 
 ## Where we lose
 

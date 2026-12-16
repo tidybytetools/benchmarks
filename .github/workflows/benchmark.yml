@@ -51,7 +51,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: .venv/bin/python -m bench.run
       - name: Write report
-        run: .venv/bin/python -m bench.charts && .venv/bin/python -m bench.report && .venv/bin/python -m bench.benchmarks_md
+        run: .venv/bin/python -m bench.charts && .venv/bin/python -m bench.report && .venv/bin/python -m bench.benchmarks_md && .venv/bin/python -m bench.readme_snippets
       - uses: actions/upload-artifact@v4
         with:
           name: results

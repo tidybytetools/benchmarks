@@ -1,10 +1,12 @@
 # Benchmarks for html-table-lite
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
-- **Web page to Markdown:** Web pages: cuts 85.4% of the tokens vs the raw HTML, more than Docling (82.3%).
+- **HTML tables:** Puts 100.0% of HTML table cells in the right place; the best other tool tested, MarkItDown, gets 99.5%. Uses 23.0 MB of memory, vs 76.8 MB for pandas.read_html. Starts in 0.05 s, vs 0.245 s for pandas.read_html.
 
-![html-token-cut](benchmarks/html-token-cut.svg)
+![html-tables](benchmarks/html-tables.svg)
+
+![html-memory](benchmarks/html-memory.svg)
 
 ## Where we lose
 

@@ -1,12 +1,14 @@
 # Benchmarks for pdf-table-pull-lite
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
 - **PDF to Markdown and tables:** PDF tables: 100.0% of cells in the right place, vs 83.3% for Docling. Ties the best tool tested (PyMuPDF find_tables, 100.0%). doc2md-lite starts in 0.102 s, vs 9.578 s for Docling.
 
 ![pdf-tables](benchmarks/pdf-tables.svg)
 
-![pdf-cold-start](benchmarks/pdf-cold-start.svg)
+![pdf-speed](benchmarks/pdf-speed.svg)
+
+![pdf-memory](benchmarks/pdf-memory.svg)
 
 ## Where we lose
 

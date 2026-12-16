@@ -2,12 +2,20 @@
  "charts": [
   "json-accuracy",
   "json-speed",
+  "json-memory",
   "pdf-tables",
   "pdf-cold-start",
   "pdf-memory",
+  "pdf-speed",
   "html-token-cut",
+  "html-tables",
+  "html-memory",
+  "html-speed",
   "chunk-quality",
   "chunk-cold-start",
+  "chunk-memory",
+  "chunk-speed",
+  "dedupe-memory",
   "dedupe-left"
  ],
  "results_date_utc": "2026-12-16 00:42"

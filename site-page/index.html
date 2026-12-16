@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Benchmark: Tidy Byte Tools vs Docling, Unstructured, MarkItDown | Tidy Byte Tools</title>
-<meta name="description" content="Open benchmark with charts. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain, json_repair and pandas. Wins and losses, every number from the results file.">
+<meta name="description" content="Benchmark with charts. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain, json_repair and pandas. Wins and losses, every number from the results file.">
 <link rel="canonical" href="https://tidybytetools.com/benchmarks/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Tidy Byte Tools benchmark: our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm and more", "datePublished": "2026-12-16", "author": {"@type": "Organization", "name": "Tidy Byte Tools", "url": "https://tidybytetools.com"}, "isBasedOn": "https://github.com/tidybytetools/benchmarks"}</script>
 <style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}figure{margin:1.2rem 0}svg{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.35rem;text-align:left}code,pre{background:#f3f4f6;padding:.1rem .3rem;border-radius:4px}pre{padding:.7rem;overflow:auto}</style>
@@ -12,7 +12,7 @@
 <h2>Scanned pages, with and without OCR</h2><p>doc2md-lite reads scanned pages only if an OCR engine is installed: the optional <code>doc2md-lite[ocr]</code> extra, or the tesseract program. With OCR it finds <b>1.0</b> of the words on our scanned page. In a plain install with no OCR engine and no tesseract it finds <b>0.0</b>: the page is skipped and listed as scanned.</p>
 <h2>Charts</h2>
 <p>Cost per 1,000 items is not shown. All local tools here are free to run, and the plain-AI (LLM) baseline was not run because no AI API key was available (not run: no LLM API key in the environment).</p>
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Broken JSON fixed exactly, with types kept" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<h3>Broken JSON repair</h3><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Broken JSON fixed exactly, with types kept" font-family="system-ui,Segoe UI,Arial,sans-serif">
 <rect width="760" height="224" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Broken JSON fixed exactly, with types kept (%)</text>
 <text x="16" y="47" font-size="12" fill="#4b5563">40 broken-JSON cases. Blue = Tidy Byte Tools. Source: results/results.json</text>
@@ -44,7 +44,23 @@
 <text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">demjson3 (non-strict)</text>
 <rect x="290" y="154" width="2.0" height="18" rx="3" fill="#9ca3af"/>
 <text x="298.0" y="167" font-size="12" fill="#111827">0.46</text>
-</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF table cells in the right place" font-family="system-ui,Segoe UI,Arial,sans-serif">
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="JSON repair: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="224" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">JSON repair: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">json.loads (no repair)</text>
+<rect x="290" y="64" width="244.6" height="18" rx="3" fill="#9ca3af"/>
+<text x="540.6" y="77" font-size="12" fill="#111827">28.9</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">demjson3 (non-strict)</text>
+<rect x="290" y="94" width="297.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="593.9" y="107" font-size="12" fill="#111827">35.2</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">json_repair</text>
+<rect x="290" y="124" width="315.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="611.7" y="137" font-size="12" fill="#111827">37.3</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827" font-weight="600">json-repair-lite (TBT)</text>
+<rect x="290" y="154" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="167" font-size="12" fill="#111827">44.9</text>
+</svg></figure><h3>PDF to Markdown and tables</h3><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF table cells in the right place" font-family="system-ui,Segoe UI,Arial,sans-serif">
 <rect width="760" height="434" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF table cells in the right place (%)</text>
 <text x="16" y="47" font-size="12" fill="#4b5563">11 table PDFs. Blue = Tidy Byte Tools. Source: results/results.json</text>
@@ -155,7 +171,44 @@
 <text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
 <rect x="290" y="364" width="380.0" height="18" rx="3" fill="#9ca3af"/>
 <text x="676.0" y="377" font-size="12" fill="#111827">1,882</text>
-</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Web pages: tokens saved vs the raw HTML" font-family="system-ui,Segoe UI,Arial,sans-serif">
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF: files per second" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="434" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF: files per second (files/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">59.7</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
+<rect x="290" y="94" width="186.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="482.2" y="107" font-size="12" fill="#111827">29.3</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
+<rect x="290" y="124" width="157.5" height="18" rx="3" fill="#2563eb"/>
+<text x="453.5" y="137" font-size="12" fill="#111827">24.8</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="154" width="111.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="407.0" y="167" font-size="12" fill="#111827">17.4</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
+<rect x="290" y="184" width="39.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="335.1" y="197" font-size="12" fill="#111827">6.15</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
+<rect x="290" y="214" width="26.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="322.2" y="227" font-size="12" fill="#111827">4.12</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
+<rect x="290" y="244" width="23.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="319.0" y="257" font-size="12" fill="#111827">3.61</text>
+<text x="282" y="287" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="274" width="17.8" height="18" rx="3" fill="#2563eb"/>
+<text x="313.8" y="287" font-size="12" fill="#111827">2.79</text>
+<text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
+<rect x="290" y="304" width="13.6" height="18" rx="3" fill="#9ca3af"/>
+<text x="309.6" y="317" font-size="12" fill="#111827">2.14</text>
+<text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
+<rect x="290" y="334" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="347" font-size="12" fill="#111827">0.19</text>
+<text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="364" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="377" font-size="12" fill="#111827">0.17</text>
+</svg></figure><h3>Web page to Markdown and tables</h3><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Web pages: tokens saved vs the raw HTML" font-family="system-ui,Segoe UI,Arial,sans-serif">
 <rect width="760" height="254" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web pages: tokens saved vs the raw HTML (%)</text>
 <text x="16" y="47" font-size="12" fill="#4b5563">higher means fewer tokens sent to an AI. Blue = Tidy Byte Tools. Source: results/results.json</text>
@@ -174,7 +227,82 @@
 <text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
 <rect x="290" y="184" width="318.1" height="18" rx="3" fill="#9ca3af"/>
 <text x="614.1" y="197" font-size="12" fill="#111827">71.5</text>
-</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: chunks over the 512-token budget" font-family="system-ui,Segoe UI,Arial,sans-serif">
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" width="760" height="314" role="img" aria-label="Web page tables: cells in the right place" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="314" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web page tables: cells in the right place (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">HTML tables. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">html-table-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">100</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="94" width="378.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="674.1" y="107" font-size="12" fill="#111827">99.5</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="124" width="377.7" height="18" rx="3" fill="#2563eb"/>
+<text x="673.7" y="137" font-size="12" fill="#111827">99.4</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
+<rect x="290" y="154" width="377.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="673.3" y="167" font-size="12" fill="#111827">99.3</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="184" width="372.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="668.8" y="197" font-size="12" fill="#111827">98.1</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">pandas.read_html</text>
+<rect x="290" y="214" width="368.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="664.2" y="227" font-size="12" fill="#111827">96.9</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">BeautifulSoup get_text</text>
+<rect x="290" y="244" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="257" font-size="12" fill="#111827">0</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" width="760" height="314" role="img" aria-label="Web pages: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="314" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web pages: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">html-table-lite (TBT)</text>
+<rect x="290" y="64" width="18.3" height="18" rx="3" fill="#2563eb"/>
+<text x="314.3" y="77" font-size="12" fill="#111827">23</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">BeautifulSoup get_text</text>
+<rect x="290" y="94" width="29.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="325.9" y="107" font-size="12" fill="#111827">37.7</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="124" width="30.2" height="18" rx="3" fill="#2563eb"/>
+<text x="326.2" y="137" font-size="12" fill="#111827">38.1</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pandas.read_html</text>
+<rect x="290" y="154" width="61.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="357.0" y="167" font-size="12" fill="#111827">76.8</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="184" width="125.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="421.3" y="197" font-size="12" fill="#111827">158</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="214" width="315.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="611.1" y="227" font-size="12" fill="#111827">397</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
+<rect x="290" y="244" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="257" font-size="12" fill="#111827">479</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" width="760" height="314" role="img" aria-label="Web pages per second" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="314" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web pages per second (pages/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">html-table-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">268</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pandas.read_html</text>
+<rect x="290" y="94" width="187.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="483.8" y="107" font-size="12" fill="#111827">132</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">BeautifulSoup get_text</text>
+<rect x="290" y="124" width="128.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="424.4" y="137" font-size="12" fill="#111827">90.4</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="154" width="40.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="336.5" y="167" font-size="12" fill="#111827">28.6</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="184" width="35.0" height="18" rx="3" fill="#2563eb"/>
+<text x="331.0" y="197" font-size="12" fill="#111827">24.6</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="214" width="15.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="311.8" y="227" font-size="12" fill="#111827">11.2</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
+<rect x="290" y="244" width="6.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="302.4" y="257" font-size="12" fill="#111827">4.48</text>
+</svg></figure><h3>Markdown chunking for RAG</h3><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: chunks over the 512-token budget" font-family="system-ui,Segoe UI,Arial,sans-serif">
 <rect width="760" height="254" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: chunks over the 512-token budget (%)</text>
 <text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
@@ -212,6 +340,60 @@
 <text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
 <rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
 <text x="676.0" y="197" font-size="12" fill="#111827">3.92</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="64" width="49.4" height="18" rx="3" fill="#2563eb"/>
+<text x="345.4" y="77" font-size="12" fill="#111827">60.9</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="94" width="71.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="367.2" y="107" font-size="12" fill="#111827">87.8</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="124" width="194.6" height="18" rx="3" fill="#9ca3af"/>
+<text x="490.6" y="137" font-size="12" fill="#111827">240</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="154" width="368.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="664.3" y="167" font-size="12" fill="#111827">454</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">468</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: files per second" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: files per second (files/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">80.9</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="94" width="90.4" height="18" rx="3" fill="#2563eb"/>
+<text x="386.4" y="107" font-size="12" fill="#111827">19.3</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="124" width="26.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="322.4" y="137" font-size="12" fill="#111827">5.62</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="154" width="13.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="309.2" y="167" font-size="12" fill="#111827">2.82</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="184" width="9.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="305.9" y="197" font-size="12" fill="#111827">2.11</text>
+</svg></figure><h3>Contact list de-duplication</h3><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Contact list: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="224" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Contact list: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dedupe-contacts-lite (TBT)</text>
+<rect x="290" y="64" width="33.5" height="18" rx="3" fill="#2563eb"/>
+<text x="329.5" y="77" font-size="12" fill="#111827">15.3</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pandas drop_duplicates (exact)</text>
+<rect x="290" y="94" width="154.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="450.8" y="107" font-size="12" fill="#111827">70.8</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">pandas + email normalize</text>
+<rect x="290" y="124" width="155.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="451.7" y="137" font-size="12" fill="#111827">71.2</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">recordlinkage (email+name+phone)</text>
+<rect x="290" y="154" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="167" font-size="12" fill="#111827">174</text>
 </svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Contact list: duplicates left" font-family="system-ui,Segoe UI,Arial,sans-serif">
 <rect width="760" height="254" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Contact list: duplicates left (rows)</text>

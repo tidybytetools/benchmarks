@@ -1,10 +1,12 @@
 # Benchmarks for dedupe-contacts-lite
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
 - **Contact list de-duplication:** No headline, because we do not beat the best other tool here. dedupe-contacts-lite: 0 duplicates left, 1 wrong merge. recordlinkage: 0 left, 1 wrong merge. A tie.
 
 ![dedupe-left](benchmarks/dedupe-left.svg)
+
+![dedupe-memory](benchmarks/dedupe-memory.svg)
 
 ## Where we lose
 

@@ -1,6 +1,6 @@
 # Benchmarks: Tidy Byte Tools vs other free tools
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
 - **Broken JSON repair:** Fixes 40/40 broken JSON cases exactly; json_repair fixes 37/40. 3.3 times faster on a 2 MB file.
 - **PDF to Markdown and tables:** PDF tables: 100.0% of cells in the right place, vs 83.3% for Docling. Ties the best tool tested (PyMuPDF find_tables, 100.0%). doc2md-lite starts in 0.102 s, vs 9.578 s for Docling.
@@ -12,17 +12,33 @@ These results come from our open benchmark: https://github.com/tidybytetools/ben
 
 ![json-speed](charts/json-speed.svg)
 
+![json-memory](charts/json-memory.svg)
+
 ![pdf-tables](charts/pdf-tables.svg)
 
 ![pdf-cold-start](charts/pdf-cold-start.svg)
 
 ![pdf-memory](charts/pdf-memory.svg)
 
+![pdf-speed](charts/pdf-speed.svg)
+
 ![html-token-cut](charts/html-token-cut.svg)
+
+![html-tables](charts/html-tables.svg)
+
+![html-memory](charts/html-memory.svg)
+
+![html-speed](charts/html-speed.svg)
 
 ![chunk-quality](charts/chunk-quality.svg)
 
 ![chunk-cold-start](charts/chunk-cold-start.svg)
+
+![chunk-memory](charts/chunk-memory.svg)
+
+![chunk-speed](charts/chunk-speed.svg)
+
+![dedupe-memory](charts/dedupe-memory.svg)
 
 ![dedupe-left](charts/dedupe-left.svg)
 

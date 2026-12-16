@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" width="760" height="314" role="img" aria-label="Web pages: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="314" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web pages: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">html-table-lite (TBT)</text>
+<rect x="290" y="64" width="18.3" height="18" rx="3" fill="#2563eb"/>
+<text x="314.3" y="77" font-size="12" fill="#111827">23</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">BeautifulSoup get_text</text>
+<rect x="290" y="94" width="29.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="325.9" y="107" font-size="12" fill="#111827">37.7</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="124" width="30.2" height="18" rx="3" fill="#2563eb"/>
+<text x="326.2" y="137" font-size="12" fill="#111827">38.1</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pandas.read_html</text>
+<rect x="290" y="154" width="61.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="357.0" y="167" font-size="12" fill="#111827">76.8</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="184" width="125.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="421.3" y="197" font-size="12" fill="#111827">158</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="214" width="315.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="611.1" y="227" font-size="12" fill="#111827">397</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
+<rect x="290" y="244" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="257" font-size="12" fill="#111827">479</text>
+</svg>

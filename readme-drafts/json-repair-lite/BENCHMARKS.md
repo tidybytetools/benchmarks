@@ -1,12 +1,14 @@
 # Benchmarks for json-repair-lite
 
-These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
 
 - **Broken JSON repair:** Fixes 40/40 broken JSON cases exactly; json_repair fixes 37/40. 3.3 times faster on a 2 MB file.
 
 ![json-accuracy](benchmarks/json-accuracy.svg)
 
 ![json-speed](benchmarks/json-speed.svg)
+
+![json-memory](benchmarks/json-memory.svg)
 
 ## Where we lose
 

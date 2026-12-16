@@ -18,19 +18,29 @@ def get(e, path):
 CHARTS = [
     ('json-accuracy', 'Broken JSON fixed exactly, with types kept', '%', 'json', 'score.exact_pct', True, '40 broken-JSON cases'),
     ('json-speed', 'Repairing a 2 MB JSON file', 'MB/s', 'json', 'score.big_2mb.mb_per_s', True, 'higher is faster'),
+    ('json-memory', 'JSON repair: peak memory', 'MB', 'json', 'perf.peak_rss_mb', False, 'lower is better'),
     ('pdf-tables', 'PDF table cells in the right place', '%', 'pdf', 'score.grid_acc_pct', True, '11 table PDFs'),
     ('pdf-cold-start', 'PDF: cold start (fresh start to first file done)', 'seconds', 'pdf', 'perf.cold_start_s', False, 'lower is faster'),
     ('pdf-memory', 'PDF: peak memory', 'MB', 'pdf', 'perf.peak_rss_mb', False, 'lower is better. doc2md-lite peak includes OCR loaded for the scan'),
+    ('pdf-speed', 'PDF: files per second', 'files/s', 'pdf', 'perf.items_per_s', True, 'higher is faster'),
     ('html-token-cut', 'Web pages: tokens saved vs the raw HTML', '%', 'html', 'score.token_reduction_pct', True, 'higher means fewer tokens sent to an AI'),
+    ('html-tables', 'Web page tables: cells in the right place', '%', 'html', 'score.grid_acc_pct', True, 'HTML tables'),
+    ('html-memory', 'Web pages: peak memory', 'MB', 'html', 'perf.peak_rss_mb', False, 'lower is better'),
+    ('html-speed', 'Web pages per second', 'pages/s', 'html', 'perf.items_per_s', True, 'higher is faster'),
     ('chunk-quality', 'Chunking: chunks over the 512-token budget', '%', 'chunk', 'score.over_512_pct', False, 'lower is better'),
     ('chunk-cold-start', 'Chunking: cold start', 'seconds', 'chunk', 'perf.cold_start_s', False, 'lower is faster'),
+    ('chunk-memory', 'Chunking: peak memory', 'MB', 'chunk', 'perf.peak_rss_mb', False, 'lower is better'),
+    ('chunk-speed', 'Chunking: files per second', 'files/s', 'chunk', 'perf.items_per_s', True, 'higher is faster'),
+    ('dedupe-memory', 'Contact list: peak memory', 'MB', 'dedupe', 'perf.peak_rss_mb', False, 'lower is better'),
     ('dedupe-left', 'Contact list: duplicates left', 'rows', 'dedupe', 'score.duplicates_left', False, 'lower is better; 292 rows, 160 real people'),
 ]
-SKIP = ('--tables text',)   # a second mode of our own tool; shown in tables, not in charts
+SKIP = ('--tables text',)
+SKIP_CHART = {'dedupe-memory': ('Apify API',)}  # cloud actor: local memory is not its memory   # a second mode of our own tool; shown in tables, not in charts
 
-def rows_for(sec, path):
+def rows_for(sec, path, chart=None):
     out = []
     for name, e in S.get(sec, {}).items():
+        if chart and any(k in name for k in SKIP_CHART.get(chart, ())): continue
         if e.get('status') != 'ran' or any(s in name for s in SKIP): continue
         v = get(e, path)
         if isinstance(v, (int, float)): out.append((name, float(v), '(TBT' in name))
@@ -87,7 +97,7 @@ def png(path, title, unit, rows, note):
 def main():
     made = []
     for fn, title, unit, sec, path, hib, note in CHARTS:
-        rows = rows_for(sec, path)
+        rows = rows_for(sec, path, fn)
         if not rows: continue
         rows.sort(key=lambda r: r[1], reverse=hib)
         open(os.path.join(OUT, fn + '.svg'), 'w').write(svg(title, unit, rows, note))

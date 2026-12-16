@@ -8,12 +8,13 @@ ROOT = C.ROOT; S = C.R['sections']
 TICKS = chr(96) * 3
 
 TOOLS = {
-    'json-repair-lite': (['json'], ['json-accuracy', 'json-speed']),
-    'md-chunk-lite': (['chunk'], ['chunk-quality', 'chunk-cold-start']),
-    'pdf-table-pull-lite': (['pdf'], ['pdf-tables', 'pdf-cold-start']),
-    'doc2md-lite': (['pdf', 'html'], ['pdf-tables', 'html-token-cut']),
-    'html-table-lite': (['html'], ['html-token-cut']),
-    'dedupe-contacts-lite': (['dedupe'], ['dedupe-left']),
+    'json-repair-lite': (['json'], ['json-accuracy', 'json-speed', 'json-memory']),
+    'md-chunk-lite': (['chunk'], ['chunk-quality', 'chunk-speed', 'chunk-memory']),
+    'pdf-table-pull-lite': (['pdf'], ['pdf-tables', 'pdf-speed', 'pdf-memory']),
+    'doc2md-lite': (['pdf', 'html'], ['pdf-tables', 'pdf-cold-start', 'html-token-cut']),
+    'html-table-lite': (['html'], ['html-tables', 'html-memory']),
+    'dedupe-contacts-lite': (['dedupe'], ['dedupe-left', 'dedupe-memory']),
+    'dataset-merge-dedupe': (['dedupe'], ['dedupe-left']),
 }
 
 def block(sec):
@@ -35,7 +36,17 @@ def write(path, secs, chart_files, title, chart_prefix):
     m = C.R['meta']
     names = {C_NICE.get(s) for s in secs} | ({'Web page to Markdown'} if 'html' in secs else set())
     hs = [h for h in headlines() if h[0] in names]
-    md = [f'# {title}', '', f'These results come from our open benchmark: https://github.com/tidybytetools/benchmarks. Last run: {m["date_utc"]} UTC. Every number here comes from results/results.json in that repo.', '']
+    if title.endswith('html-table-lite'):
+        # the page headline for web pages is about doc2md-lite; html-table-lite gets its own line from the verdicts
+        VV = json.load(open(os.path.join(ROOT, 'results', 'verdicts.json')))
+        mine = {v['metric']: v for v in VV if v['tbt_tool'] == 'html-table-lite (TBT)'}
+        acc, mem, cold = mine.get('HTML table cells in the right place, %'), mine.get('Peak memory, MB'), mine.get('Cold start, seconds')
+        parts = []
+        if acc: parts.append(f"Puts {acc['tbt']}% of HTML table cells in the right place; the best other tool tested, {acc['best_other_tool']}, gets {acc['best_other']}%.")
+        if mem and mem['result'] == 'win': parts.append(f"Uses {mem['tbt']} MB of memory, vs {mem['best_other']} MB for {mem['best_other_tool']}.")
+        if cold and cold['result'] == 'win': parts.append(f"Starts in {cold['tbt']} s, vs {cold['best_other']} s for {cold['best_other_tool']}.")
+        hs = [('HTML tables', ' '.join(parts), '')]
+    md = [f'# {title}', '', f'These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: {m["date_utc"]} UTC. Every number here comes from results/results.json in that repo.', '']
     for cat, h, note in hs:
         md.append(f'- **{cat}:** {h if h else "No headline, because we do not beat the best other tool here. " + note}')
     md.append('')

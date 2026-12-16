@@ -80,9 +80,13 @@ def main():
     wins = sum(1 for v in V if v['result'] == 'win'); ties = sum(1 for v in V if v['result'] == 'tie')
     m = R['meta']
     charts_html = []
+    last = None
     for fn, title, unit, sec, path, hib, note in C.CHARTS:
         p = os.path.join(ROOT, 'charts', fn + '.svg')
-        if os.path.exists(p): charts_html.append('<figure>' + open(p).read() + '</figure>')
+        if not os.path.exists(p): continue
+        if sec != last:
+            charts_html.append('<h3>' + e(C_NICE.get(sec, sec)) + '</h3>'); last = sec
+        charts_html.append('<figure>' + open(p).read() + '</figure>')
     core = ''
     cp = os.path.join(ROOT, 'results', 'core-install.json')
     if os.path.exists(cp):
@@ -98,7 +102,7 @@ def main():
     ver_html = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(str(c))}</td><td>{e(str(d))}</td></tr>' for a, b, c, d in versions())
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Benchmark: Tidy Byte Tools vs Docling, Unstructured, MarkItDown | Tidy Byte Tools</title>
-<meta name="description" content="Open benchmark with charts. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain, json_repair and pandas. Wins and losses, every number from the results file.">
+<meta name="description" content="Benchmark with charts. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain, json_repair and pandas. Wins and losses, every number from the results file.">
 <link rel="canonical" href="https://tidybytetools.com/benchmarks/">
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <style>body{{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}}figure{{margin:1.2rem 0}}svg{{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px}}table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #ddd;padding:.35rem;text-align:left}}code,pre{{background:#f3f4f6;padding:.1rem .3rem;border-radius:4px}}pre{{padding:.7rem;overflow:auto}}</style>

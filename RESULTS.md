@@ -7,7 +7,7 @@ Last run: 2026-12-16 00:13 UTC, Python 3.12.16, 8 CPUs, Linux-6.12.115+-x86_64-w
 
 **Plain-AI baseline (asking an LLM to do the job):** not run: no LLM API key in the environment.
 
-## Summary: 12 wins, 6 losses, 15 ties
+## Summary: 12 wins, 4 losses, 17 ties
 
 Each line compares our best tool with the best other tool on one measure. Simple baselines (plain json.loads, BeautifulSoup text, a regex, exact-row pandas) are shown in the tables but not counted here.
 
@@ -32,8 +32,6 @@ Each line compares our best tool with the best other tool on one measure. Simple
 - Broken JSON repair: Peak memory, MB: **46.8** (json-repair-lite (TBT)) vs 36.8 (demjson3 (non-strict))
 - PDF to Markdown and tables: Peak memory, MB: **62.9** (pdf-table-pull-lite (TBT)) vs 59.7 (pdfplumber)
 - PDF to Markdown and tables: Files per second: **22.1** (pdf-table-pull-lite (TBT)) vs 58.6 (Camelot stream)
-- CSV de-duplication (contacts): Duplicates left: **4** (dataset-merge-dedupe (TBT, Apify API)) vs 0 (recordlinkage (email+name+phone))
-- CSV de-duplication (contacts): Different people wrongly merged: **6** (dataset-merge-dedupe (TBT, Apify API)) vs 1 (recordlinkage (email+name+phone))
 
 ### Ties (within 2%)
 
@@ -51,6 +49,8 @@ Each line compares our best tool with the best other tool on one measure. Simple
 - Markdown chunking for RAG: Chunks over the 512-token budget, %: 0 (md-chunk-lite (TBT)) vs 0 (LangChain header+recursive (tiktoken))
 - Markdown chunking for RAG: Table pieces that lost their column names: 0 (md-chunk-lite (TBT)) vs 0 (Unstructured chunk_by_title)
 - Markdown chunking for RAG: Chunks that keep their heading, %: 100 (md-chunk-lite (TBT)) vs 100 (LangChain header+recursive (tiktoken))
+- CSV de-duplication (contacts): Duplicates left: 0 (dataset-merge-dedupe (TBT, Apify API)) vs 0 (recordlinkage (email+name+phone))
+- CSV de-duplication (contacts): Different people wrongly merged: 1 (dataset-merge-dedupe (TBT, Apify API)) vs 1 (recordlinkage (email+name+phone))
 - Phone number cleanup: Phone numbers right (E.164), %: 100 (phone-format-lite (TBT)) vs 100 (phonenumbers)
 
 ### Against the big parsers (Docling and Unstructured)
@@ -159,7 +159,8 @@ What we plan to fix is in [GAPS.md](GAPS.md). Notes on fairness are in [METHOD.m
 
 | Tool | Rows kept | True unique | Dupes left | People lost | Caught by kind | Cold start s | Per sec | Peak MB | 1-file MB | Install MB | Deps | Version |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **dataset-merge-dedupe (TBT, Apify API)** | 158 | 160 | 4 | 6 | case 38/39, gmail 2/4, name 30/30, phone 28/29, space 30/30 | 3.19 | 0.3 | 22.6 | 22.7 | - | - | - |
+| **dataset-merge-dedupe (TBT, Apify API)** | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 5.38 | 0.18 | 22.3 | 22.3 | - | - | - |
+| **dedupe-contacts-lite (TBT)** | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 0.048 | 59.3 | 16.3 | 16.1 | 0 | 0 | 1.0.0 |
 | pandas drop_duplicates (exact) | 292 | 160 | 132 | 0 | case 0/39, gmail 0/4, name 0/30, phone 0/29, space 0/30 | 0.237 | 408.7 | 66.8 | 67 | 97.1 | 3 | 3.1.2 |
 | pandas + email normalize | 158 | 160 | 4 | 6 | case 38/39, gmail 2/4, name 30/30, phone 28/29, space 30/30 | 0.229 | 269.5 | 67.1 | 67.2 | 97.1 | 3 | 3.1.2 |
 | recordlinkage (email+name+phone) | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 1.26 | 4.56 | 166.2 | 166.2 | 250.2 | 11 | 0.14 |

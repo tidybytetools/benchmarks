@@ -6,3 +6,4 @@ md-chunk-lite
 html-table-lite @ git+https://github.com/tidybytetools/html-table-lite
 email-check-lite @ git+https://github.com/tidybytetools/email-check-lite
 phone-format-lite @ git+https://github.com/tidybytetools/phone-format-lite
+dedupe-contacts-lite @ git+https://github.com/tidybytetools/dedupe-contacts-lite

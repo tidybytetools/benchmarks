@@ -1,3 +1,4 @@
+dedupe-contacts-lite @ git+https://github.com/tidybytetools/dedupe-contacts-lite@ff21867390529883a4acbdf47914eeca9635435c
 accelerate==1.16.0
 aiofiles==25.1.0
 aiohappyeyeballs==2.7.1

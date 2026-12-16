@@ -1469,34 +1469,71 @@
     "install": null,
     "status": "ran",
     "perf": {
-     "cold_start_s": 3.192,
-     "import_s": 0.023,
-     "total_s": 3.309,
-     "items_per_s": 0.3,
-     "peak_rss_mb": 22.6,
+     "cold_start_s": 5.379,
+     "import_s": 0.022,
+     "total_s": 5.685,
+     "items_per_s": 0.18,
+     "peak_rss_mb": 22.3,
      "errors": 0,
      "cold_start_runs": [
-      3.192,
-      3.052,
-      4.881
+      6.063,
+      5.379,
+      5.091
      ],
-     "one_file_peak_mb": 22.7
+     "one_file_peak_mb": 22.3
     },
     "score": {
      "rows_in": 292,
-     "rows_kept": 158,
+     "rows_kept": 159,
      "true_unique": 160,
-     "duplicates_left": 4,
-     "people_lost": 6,
+     "duplicates_left": 0,
+     "people_lost": 1,
      "caught_by_kind": {
       "case": "38/39",
-      "gmail": "2/4",
+      "gmail": "4/4",
       "name": "30/30",
       "phone": "28/29",
       "space": "30/30"
      }
     },
-    "run_date": "2026-12-15 23:17"
+    "run_date": "2026-12-16 00:18"
+   },
+   "dedupe-contacts-lite (TBT)": {
+    "install": {
+     "version": "1.0.0",
+     "install_mb": 0.0,
+     "deps": 0
+    },
+    "status": "ran",
+    "perf": {
+     "cold_start_s": 0.048,
+     "import_s": 0.012,
+     "total_s": 0.028,
+     "items_per_s": 59.34,
+     "peak_rss_mb": 16.3,
+     "errors": 0,
+     "cold_start_runs": [
+      0.048,
+      0.054,
+      0.048
+     ],
+     "one_file_peak_mb": 16.1
+    },
+    "score": {
+     "rows_in": 292,
+     "rows_kept": 159,
+     "true_unique": 160,
+     "duplicates_left": 0,
+     "people_lost": 1,
+     "caught_by_kind": {
+      "case": "38/39",
+      "gmail": "4/4",
+      "name": "30/30",
+      "phone": "28/29",
+      "space": "30/30"
+     }
+    },
+    "run_date": "2026-12-16 00:19"
    },
    "pandas drop_duplicates (exact)": {
     "install": {

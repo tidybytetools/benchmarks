@@ -196,6 +196,12 @@ def dd_recordlinkage():
             if k not in seen: seen.add(k); keep.append(r)
         return keep
     return run
+def dd_tbt_lite():
+    import csv, dedupe_contacts_lite as d
+    def run(path):
+        with open(path, encoding='utf-8') as f: rows = list(csv.DictReader(f))
+        return [g.row['rid'] for g in d.dedupe(rows, ['email']).groups]
+    return run
 def dd_tbt_apify():
     import urllib.request
     tok = os.environ.get('APIFY_TOKEN')
@@ -245,7 +251,7 @@ ADAPTERS = {
              'Docling': html_docling, 'Unstructured': html_unstructured, 'BeautifulSoup get_text': html_bs4_text},
     'chunk': {'md-chunk-lite (TBT)': chunk_tbt, 'LangChain header+recursive (tiktoken)': chunk_langchain, 'LlamaIndex Markdown+Sentence': chunk_llamaindex,
               'Docling HybridChunker': chunk_docling, 'Unstructured chunk_by_title': chunk_unstructured},
-    'dedupe': {'dataset-merge-dedupe (TBT, Apify API)': dd_tbt_apify, 'pandas drop_duplicates (exact)': dd_pandas_exact, 'pandas + email normalize': dd_pandas_email,
+    'dedupe': {'dataset-merge-dedupe (TBT, Apify API)': dd_tbt_apify, 'dedupe-contacts-lite (TBT)': dd_tbt_lite, 'pandas drop_duplicates (exact)': dd_pandas_exact, 'pandas + email normalize': dd_pandas_email,
                'recordlinkage (email+name+phone)': dd_recordlinkage},
     'phones': {'phone-format-lite (TBT)': ph_tbt, 'phonenumbers': ph_phonenumbers, 'regex digits': ph_regex},
     'dates': {'pandas to_datetime(mixed)': dt_pandas, 'dateutil.parser': dt_dateutil},
@@ -257,6 +263,6 @@ DISTS = {'json-repair-lite (TBT)': 'json-repair-lite', 'json_repair': 'json-repa
          'MarkItDown': 'markitdown', 'Docling': 'docling', 'Unstructured hi_res': 'unstructured', 'Unstructured fast': 'unstructured', 'Unstructured': 'unstructured',
          'html-table-lite (TBT)': 'html-table-lite', 'pandas.read_html': 'pandas', 'BeautifulSoup get_text': 'beautifulsoup4',
          'md-chunk-lite (TBT)': 'md-chunk-lite', 'LangChain header+recursive (tiktoken)': 'langchain-text-splitters', 'LlamaIndex Markdown+Sentence': 'llama-index-core',
-         'Docling HybridChunker': 'docling', 'Unstructured chunk_by_title': 'unstructured', 'dataset-merge-dedupe (TBT, Apify API)': None,
+         'Docling HybridChunker': 'docling', 'Unstructured chunk_by_title': 'unstructured', 'dataset-merge-dedupe (TBT, Apify API)': None, 'dedupe-contacts-lite (TBT)': 'dedupe-contacts-lite',
          'pandas drop_duplicates (exact)': 'pandas', 'pandas + email normalize': 'pandas', 'recordlinkage (email+name+phone)': 'recordlinkage',
          'phone-format-lite (TBT)': 'phone-format-lite', 'phonenumbers': 'phonenumbers', 'regex digits': None, 'pandas to_datetime(mixed)': 'pandas', 'dateutil.parser': 'python-dateutil'}

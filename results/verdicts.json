@@ -272,18 +272,18 @@
  {
   "section": "dedupe",
   "metric": "Duplicates left",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "dataset-merge-dedupe (TBT, Apify API)",
-  "tbt": 4,
+  "tbt": 0,
   "best_other_tool": "recordlinkage (email+name+phone)",
   "best_other": 0
  },
  {
   "section": "dedupe",
   "metric": "Different people wrongly merged",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "dataset-merge-dedupe (TBT, Apify API)",
-  "tbt": 6,
+  "tbt": 1,
   "best_other_tool": "recordlinkage (email+name+phone)",
   "best_other": 1
  },

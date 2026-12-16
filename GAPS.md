@@ -53,12 +53,11 @@ From the run on 2026-12-15 (see [RESULTS.md](RESULTS.md)). Each item names the t
     *Fix:* fill a missing value with `null` and add `truncated: true` to the report, so agents know the output is incomplete.
    *Fixed in json-repair-lite 1.1.0:* truncation cases now pass 8/8.
 
-## CSV de-duplication (dataset-merge-dedupe on Apify)
+## CSV de-duplication (dataset-merge-dedupe on Apify, dedupe-contacts-lite)
 
-16. **Gmail dots and +tags are not matched, and shared inboxes merge different people.** 4 duplicates are left, and 6 different people are wrongly merged because they share an address like info@company.com. recordlinkage (email + name + phone) leaves 0 and wrongly merges 1. Today our published version gives the same answer as `pandas` with lowercased emails.
-    *Fix:* ship the Gmail rule (remove dots and +tags on gmail.com and googlemail.com), phone matching to E.164, and a name check before merging on a role or shared inbox (info@, sales@, support@...). The code for most of this exists but is not released yet.
-17. **There is no free local version of dedupe**, so the benchmark can only run it with an Apify token.
-    *Fix:* publish a `dedupe-lite` CLI (stdlib only) with the same rules, as the free twin.
+16. **Gmail dots and +tags, and shared inboxes.** *Fixed in dataset-merge-dedupe 1.0.8 and dedupe-contacts-lite 1.0.0.* Both now keep 159 of 292 rows, leave 0 duplicates, and wrongly merge 1 person. That ties recordlinkage (159 kept, 0 left, 1 wrongly merged). Before, the published actor kept 158, left 4 duplicates and wrongly merged 6 people who share an inbox like info@company.com.
+    *Still open:* 1 wrong merge remains, the same one recordlinkage makes. Look at which pair it is and add a check (for example a different phone or name on a shared inbox) before merging.
+17. **No free local dedupe.** *Fixed:* dedupe-contacts-lite 1.0.0 is the free local version. It gives the same result as the Apify actor (159 kept, 0 duplicates left, 1 wrongly merged) and runs without a token.
 
 ## Coverage gaps (we have no free tool to test)
 

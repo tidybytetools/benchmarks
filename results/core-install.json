@@ -1,0 +1,63 @@
+{
+ "note": "Core-install check: doc2md-lite and pdf-table-pull-lite installed on their own (no [ocr] extra, no PyMuPDF),",
+ "versions": {
+  "doc2md-lite": "1.3.0",
+  "pdf-table-pull-lite": "1.4.0"
+ },
+ "ocr_packages_present": [],
+ "tesseract_on_path": false,
+ "results": {
+  "default (ocr=auto)": {
+   "scan_recall": 0.0,
+   "ocr_pages": [],
+   "scanned_pages": [
+    1
+   ],
+   "order": 1.0,
+   "boiler_hits": 0,
+   "cid_recall": 1.0
+  },
+  "ocr=off": {
+   "scan_recall": 0.0,
+   "ocr_pages": [],
+   "scanned_pages": [
+    1
+   ],
+   "order": 1.0,
+   "boiler_hits": 0,
+   "cid_recall": 1.0
+  },
+  "doc2md-lite (auto)": {
+   "grid_acc_pct": 100.0,
+   "per_doc_grid_pct": {
+    "01-ruled-invoice": 100,
+    "02-borderless-statement": 100,
+    "03-ruled-wrapped-cells": 100,
+    "04-two-tables": 100,
+    "05-long-multipage": 100,
+    "06-striped-rules-only": 100,
+    "07-ruled-empty-cells": 100,
+    "08-borderless-between-text": 100,
+    "09-shaded-no-lines": 100,
+    "L2-merged-cells": 100,
+    "L3-borderless": 100
+   }
+  },
+  "pdf-table-pull-lite": {
+   "grid_acc_pct": 100.0,
+   "per_doc_grid_pct": {
+    "01-ruled-invoice": 100,
+    "02-borderless-statement": 100,
+    "03-ruled-wrapped-cells": 100,
+    "04-two-tables": 100,
+    "05-long-multipage": 100,
+    "06-striped-rules-only": 100,
+    "07-ruled-empty-cells": 100,
+    "08-borderless-between-text": 100,
+    "09-shaded-no-lines": 100,
+    "L2-merged-cells": 100,
+    "L3-borderless": 100
+   }
+  }
+ }
+}

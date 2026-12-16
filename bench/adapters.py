@@ -126,7 +126,7 @@ def html_bs4_text():
 # ---------------- Chunking ----------------
 def chunk_tbt():
     import md_chunk_lite as m
-    return lambda path: [{'text': c['text'], 'meta': ' > '.join(c.get('heading_path') or [])} for c in m.chunk_markdown(open(path, encoding='utf-8').read(), max_chars=CHAR_BUDGET)]
+    return lambda path: [{'text': c['text'], 'meta': ' > '.join(c.get('heading_path') or [])} for c in m.chunk_markdown(open(path, encoding='utf-8').read(), max_tokens=BUDGET_TOKENS)]
 def chunk_langchain():
     from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
     hs = MarkdownHeaderTextSplitter([('#', 'h1'), ('##', 'h2'), ('###', 'h3')], strip_headers=False)
@@ -237,7 +237,7 @@ def dt_dateutil():
 
 ADAPTERS = {
     'json': {'json-repair-lite (TBT)': json_tbt, 'json_repair': json_repair_pkg, 'demjson3 (non-strict)': json_demjson, 'json.loads (no repair)': json_stdlib},
-    'pdf': {'doc2md-lite (TBT)': pdf_doc2md('lines'), 'doc2md-lite --tables text (TBT)': pdf_doc2md('text'), 'pdf-table-pull-lite (TBT)': pdf_tablepull,
+    'pdf': {'doc2md-lite (TBT)': pdf_doc2md('auto'), 'doc2md-lite --tables text (TBT)': pdf_doc2md('text'), 'pdf-table-pull-lite (TBT)': pdf_tablepull,
             'pymupdf4llm': pdf_pymupdf4llm, 'PyMuPDF find_tables': pdf_pymupdf_tables, 'pdfplumber': pdf_pdfplumber, 'Camelot lattice': pdf_camelot('lattice'),
             'Camelot stream': pdf_camelot('stream'), 'MarkItDown': pdf_markitdown, 'Docling': pdf_docling, 'Unstructured hi_res': pdf_unstructured('hi_res'),
             'Unstructured fast': pdf_unstructured('fast')},

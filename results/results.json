@@ -1,10 +1,10 @@
 {
  "meta": {
-  "date_utc": "2026-12-16 00:03",
+  "date_utc": "2026-12-16 00:13",
   "python": "3.12.16",
   "machine": "x86_64",
-  "cpus": 2,
-  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "cpus": 8,
+  "system": "Linux-6.12.115+-x86_64-with-glibc2.41",
   "tokenizer": "tiktoken cl100k_base",
   "llm_baseline": "not run: no LLM API key in the environment"
  },
@@ -12,51 +12,47 @@
   "json": {
    "json-repair-lite (TBT)": {
     "install": {
-     "version": "1.0.3",
-     "install_mb": 30.7,
-     "deps": 30
+     "version": "1.1.0",
+     "install_mb": 0.2,
+     "deps": 1
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.042,
-     "import_s": 0.023,
-     "total_s": 1.771,
-     "items_per_s": 23.47,
-     "peak_rss_mb": 40.4,
+     "cold_start_s": 0.04,
+     "import_s": 0.024,
+     "total_s": 0.251,
+     "items_per_s": 180.57,
+     "peak_rss_mb": 46.8,
      "errors": 0,
      "cold_start_runs": [
+      0.041,
       0.04,
-      0.042,
-      0.045
+      0.038
      ],
-     "one_file_peak_mb": 14.9
+     "one_file_peak_mb": 16.6
     },
     "score": {
-     "exact": 37,
+     "exact": 40,
      "cases": 40,
-     "exact_pct": 92.5,
+     "exact_pct": 100.0,
      "by_category": {
       "fences": "4/4",
       "comments": "4/4",
       "pythonisms": "6/6",
       "types": "4/4",
       "quotes": "7/7",
-      "truncation": "7/8",
-      "multi": "2/4",
+      "truncation": "8/8",
+      "multi": "4/4",
       "valid": "3/3"
      },
-     "failed_cases": [
-      "trunc-after-key",
-      "ndjson",
-      "ndjson-one-broken"
-     ],
+     "failed_cases": [],
      "big_2mb": {
       "ok": true,
-      "sec": 1.744,
-      "mb_per_s": 1.02
+      "sec": 0.225,
+      "mb_per_s": 7.94
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "json_repair": {
     "install": {
@@ -66,18 +62,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.042,
-     "import_s": 0.025,
-     "total_s": 0.806,
-     "items_per_s": 52.52,
-     "peak_rss_mb": 37.3,
+     "cold_start_s": 0.038,
+     "import_s": 0.023,
+     "total_s": 0.749,
+     "items_per_s": 56.51,
+     "peak_rss_mb": 38.9,
      "errors": 0,
      "cold_start_runs": [
       0.042,
-      0.042,
-      0.041
+      0.038,
+      0.038
      ],
-     "one_file_peak_mb": 14.9
+     "one_file_peak_mb": 16.5
     },
     "score": {
      "exact": 37,
@@ -100,11 +96,11 @@
      ],
      "big_2mb": {
       "ok": true,
-      "sec": 0.779,
-      "mb_per_s": 2.29
+      "sec": 0.724,
+      "mb_per_s": 2.47
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "demjson3 (non-strict)": {
     "install": {
@@ -114,18 +110,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.024,
-     "import_s": 0.007,
-     "total_s": 4.287,
-     "items_per_s": 9.58,
-     "peak_rss_mb": 35.2,
+     "cold_start_s": 0.021,
+     "import_s": 0.006,
+     "total_s": 4.328,
+     "items_per_s": 9.49,
+     "peak_rss_mb": 36.8,
      "errors": 24,
      "cold_start_runs": [
-      0.024,
-      0.025,
-      0.024
+      0.021,
+      0.021,
+      0.02
      ],
-     "one_file_peak_mb": 12.3
+     "one_file_peak_mb": 13.6
     },
     "score": {
      "exact": 14,
@@ -171,11 +167,11 @@
      ],
      "big_2mb": {
       "ok": true,
-      "sec": 4.269,
-      "mb_per_s": 0.42
+      "sec": 4.312,
+      "mb_per_s": 0.41
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "json.loads (no repair)": {
     "install": null,
@@ -183,16 +179,16 @@
     "perf": {
      "cold_start_s": 0.018,
      "import_s": 0.0,
-     "total_s": 0.022,
-     "items_per_s": 1830.61,
-     "peak_rss_mb": 28.9,
+     "total_s": 0.018,
+     "items_per_s": 2281.95,
+     "peak_rss_mb": 30.2,
      "errors": 37,
      "cold_start_runs": [
       0.018,
-      0.018,
-      0.018
+      0.02,
+      0.017
      ],
-     "one_file_peak_mb": 11.0
+     "one_file_peak_mb": 12.3
     },
     "score": {
      "exact": 4,
@@ -248,142 +244,38 @@
      ],
      "big_2mb": {
       "ok": false,
-      "sec": 0.022,
-      "mb_per_s": 80.41
+      "sec": 0.018,
+      "mb_per_s": 100.21
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    }
   },
   "pdf": {
    "doc2md-lite (TBT)": {
     "install": {
-     "version": "1.2.5",
-     "install_mb": 69.9,
-     "deps": 36
+     "version": "1.3.0",
+     "install_mb": 56.1,
+     "deps": 11
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.105,
-     "import_s": 0.002,
-     "total_s": 0.688,
-     "items_per_s": 21.87,
-     "peak_rss_mb": 63.9,
-     "errors": 0,
-     "cold_start_runs": [
-      0.105,
-      0.105,
-      0.104
-     ],
-     "one_file_peak_mb": 37.1
-    },
-    "score": {
-     "grid_acc_pct": 78.2,
-     "cell_f1": 0.876,
-     "per_doc_grid_pct": {
-      "01-ruled-invoice": 100,
-      "02-borderless-statement": 0,
-      "03-ruled-wrapped-cells": 100,
-      "04-two-tables": 100,
-      "05-long-multipage": 100,
-      "06-striped-rules-only": 0,
-      "07-ruled-empty-cells": 100,
-      "08-borderless-between-text": 0,
-      "09-shaded-no-lines": 0,
-      "L2-merged-cells": 100,
-      "L3-borderless": 0
-     },
-     "text": {
-      "order": 0.6,
-      "L1_recall": 1.0,
-      "boiler_hits": 9,
-      "boiler_max": 12,
-      "L4_recall": 0.996,
-      "scan_recall": 0.0,
-      "cid_recall": 1.0,
-      "cid_garbage_chars": 0
-     },
-     "output_tokens": 5814,
-     "errors": []
-    },
-    "run_date": "2026-12-16 00:03"
-   },
-   "doc2md-lite --tables text (TBT)": {
-    "install": {
-     "version": "1.2.5",
-     "install_mb": 69.9,
-     "deps": 36
-    },
-    "status": "ran",
-    "perf": {
-     "cold_start_s": 0.101,
+     "cold_start_s": 0.096,
      "import_s": 0.003,
-     "total_s": 0.995,
-     "items_per_s": 15.12,
-     "peak_rss_mb": 63.6,
+     "total_s": 4.616,
+     "items_per_s": 3.25,
+     "peak_rss_mb": 605.2,
      "errors": 0,
      "cold_start_runs": [
-      0.101,
-      0.104,
-      0.1
-     ],
-     "one_file_peak_mb": 37.1
-    },
-    "score": {
-     "grid_acc_pct": 83.0,
-     "cell_f1": 0.904,
-     "per_doc_grid_pct": {
-      "01-ruled-invoice": 100,
-      "02-borderless-statement": 100,
-      "03-ruled-wrapped-cells": 100,
-      "04-two-tables": 100,
-      "05-long-multipage": 100,
-      "06-striped-rules-only": 0,
-      "07-ruled-empty-cells": 100,
-      "08-borderless-between-text": 0,
-      "09-shaded-no-lines": 0,
-      "L2-merged-cells": 100,
-      "L3-borderless": 0
-     },
-     "text": {
-      "order": 0.6,
-      "L1_recall": 0.672,
-      "boiler_hits": 4,
-      "boiler_max": 12,
-      "L4_recall": 0.621,
-      "scan_recall": 0.0,
-      "cid_recall": 0.729,
-      "cid_garbage_chars": 0
-     },
-     "output_tokens": 9086,
-     "errors": []
-    },
-    "run_date": "2026-12-16 00:03"
-   },
-   "pdf-table-pull-lite (TBT)": {
-    "install": {
-     "version": "1.3.5",
-     "install_mb": 69.3,
-     "deps": 34
-    },
-    "status": "ran",
-    "perf": {
-     "cold_start_s": 0.102,
-     "import_s": 0.002,
-     "total_s": 0.956,
-     "items_per_s": 15.72,
-     "peak_rss_mb": 62.7,
-     "errors": 0,
-     "cold_start_runs": [
+      0.095,
       0.102,
-      0.107,
-      0.101
+      0.096
      ],
-     "one_file_peak_mb": 37.1
+     "one_file_peak_mb": 34.2
     },
     "score": {
-     "grid_acc_pct": 92.1,
-     "cell_f1": 0.952,
+     "grid_acc_pct": 100.0,
+     "cell_f1": 1.0,
      "per_doc_grid_pct": {
       "01-ruled-invoice": 100,
       "02-borderless-statement": 100,
@@ -392,16 +284,120 @@
       "05-long-multipage": 100,
       "06-striped-rules-only": 100,
       "07-ruled-empty-cells": 100,
-      "08-borderless-between-text": 0,
+      "08-borderless-between-text": 100,
       "09-shaded-no-lines": 100,
       "L2-merged-cells": 100,
-      "L3-borderless": 0
+      "L3-borderless": 100
+     },
+     "text": {
+      "order": 1.0,
+      "L1_recall": 1.0,
+      "boiler_hits": 0,
+      "boiler_max": 12,
+      "L4_recall": 1.0,
+      "scan_recall": 1.0,
+      "cid_recall": 1.0,
+      "cid_garbage_chars": 0
+     },
+     "output_tokens": 6164,
+     "errors": []
+    },
+    "run_date": "2026-12-16 00:06"
+   },
+   "doc2md-lite --tables text (TBT)": {
+    "install": {
+     "version": "1.3.0",
+     "install_mb": 56.1,
+     "deps": 11
+    },
+    "status": "ran",
+    "perf": {
+     "cold_start_s": 0.099,
+     "import_s": 0.004,
+     "total_s": 4.92,
+     "items_per_s": 3.05,
+     "peak_rss_mb": 605.0,
+     "errors": 0,
+     "cold_start_runs": [
+      0.097,
+      0.099,
+      0.113
+     ],
+     "one_file_peak_mb": 34.1
+    },
+    "score": {
+     "grid_acc_pct": 100.0,
+     "cell_f1": 1.0,
+     "per_doc_grid_pct": {
+      "01-ruled-invoice": 100,
+      "02-borderless-statement": 100,
+      "03-ruled-wrapped-cells": 100,
+      "04-two-tables": 100,
+      "05-long-multipage": 100,
+      "06-striped-rules-only": 100,
+      "07-ruled-empty-cells": 100,
+      "08-borderless-between-text": 100,
+      "09-shaded-no-lines": 100,
+      "L2-merged-cells": 100,
+      "L3-borderless": 100
+     },
+     "text": {
+      "order": 1.0,
+      "L1_recall": 1.0,
+      "boiler_hits": 0,
+      "boiler_max": 12,
+      "L4_recall": 1.0,
+      "scan_recall": 1.0,
+      "cid_recall": 1.0,
+      "cid_garbage_chars": 0
+     },
+     "output_tokens": 6164,
+     "errors": []
+    },
+    "run_date": "2026-12-16 00:06"
+   },
+   "pdf-table-pull-lite (TBT)": {
+    "install": {
+     "version": "1.4.0",
+     "install_mb": 55.3,
+     "deps": 8
+    },
+    "status": "ran",
+    "perf": {
+     "cold_start_s": 0.101,
+     "import_s": 0.003,
+     "total_s": 0.682,
+     "items_per_s": 22.09,
+     "peak_rss_mb": 62.9,
+     "errors": 0,
+     "cold_start_runs": [
+      0.101,
+      0.1,
+      0.101
+     ],
+     "one_file_peak_mb": 34.1
+    },
+    "score": {
+     "grid_acc_pct": 100.0,
+     "cell_f1": 1.0,
+     "per_doc_grid_pct": {
+      "01-ruled-invoice": 100,
+      "02-borderless-statement": 100,
+      "03-ruled-wrapped-cells": 100,
+      "04-two-tables": 100,
+      "05-long-multipage": 100,
+      "06-striped-rules-only": 100,
+      "07-ruled-empty-cells": 100,
+      "08-borderless-between-text": 100,
+      "09-shaded-no-lines": 100,
+      "L2-merged-cells": 100,
+      "L3-borderless": 100
      },
      "text": null,
      "output_tokens": null,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "pymupdf4llm": {
     "install": {
@@ -411,18 +407,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 1.116,
-     "import_s": 0.161,
-     "total_s": 9.072,
-     "items_per_s": 1.68,
-     "peak_rss_mb": 628.5,
+     "cold_start_s": 1.193,
+     "import_s": 0.15,
+     "total_s": 8.652,
+     "items_per_s": 1.76,
+     "peak_rss_mb": 578.1,
      "errors": 0,
      "cold_start_runs": [
-      1.117,
-      1.116,
-      1.109
+      1.193,
+      1.302,
+      1.096
      ],
-     "one_file_peak_mb": 338.1
+     "one_file_peak_mb": 324.6
     },
     "score": {
      "grid_acc_pct": 98.7,
@@ -453,7 +449,7 @@
      "output_tokens": 6766,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "PyMuPDF find_tables": {
     "install": {
@@ -463,18 +459,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.669,
-     "import_s": 0.077,
-     "total_s": 5.768,
-     "items_per_s": 2.64,
-     "peak_rss_mb": 364.0,
+     "cold_start_s": 0.621,
+     "import_s": 0.076,
+     "total_s": 3.663,
+     "items_per_s": 4.18,
+     "peak_rss_mb": 367.2,
      "errors": 0,
      "cold_start_runs": [
-      0.684,
-      0.669,
-      0.666
+      0.701,
+      0.542,
+      0.621
      ],
-     "one_file_peak_mb": 279.6
+     "one_file_peak_mb": 281.7
     },
     "score": {
      "grid_acc_pct": 100.0,
@@ -496,7 +492,7 @@
      "output_tokens": null,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "pdfplumber": {
     "install": {
@@ -506,18 +502,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.102,
-     "import_s": 0.076,
-     "total_s": 0.662,
-     "items_per_s": 25.59,
-     "peak_rss_mb": 62.8,
+     "cold_start_s": 0.096,
+     "import_s": 0.071,
+     "total_s": 0.615,
+     "items_per_s": 27.57,
+     "peak_rss_mb": 59.7,
      "errors": 0,
      "cold_start_runs": [
-      0.102,
-      0.1,
-      0.103
+      0.096,
+      0.093,
+      0.099
      ],
-     "one_file_peak_mb": 36.8
+     "one_file_peak_mb": 33.6
     },
     "score": {
      "grid_acc_pct": 78.2,
@@ -548,28 +544,28 @@
      "output_tokens": 5143,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "Camelot lattice": {
     "install": {
      "version": "2.2.0",
-     "install_mb": 323.8,
+     "install_mb": 323.6,
      "deps": 13
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.801,
-     "import_s": 0.563,
-     "total_s": 4.519,
-     "items_per_s": 3.79,
-     "peak_rss_mb": 309.9,
+     "cold_start_s": 0.845,
+     "import_s": 0.555,
+     "total_s": 3.713,
+     "items_per_s": 4.75,
+     "peak_rss_mb": 287.6,
      "errors": 0,
      "cold_start_runs": [
       0.845,
-      0.798,
-      0.801
+      0.785,
+      0.932
      ],
-     "one_file_peak_mb": 260.3
+     "one_file_peak_mb": 244.7
     },
     "score": {
      "grid_acc_pct": 78.2,
@@ -591,28 +587,28 @@
      "output_tokens": null,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "Camelot stream": {
     "install": {
      "version": "2.2.0",
-     "install_mb": 323.8,
+     "install_mb": 323.6,
      "deps": 13
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.584,
-     "import_s": 0.568,
-     "total_s": 0.868,
-     "items_per_s": 49.99,
-     "peak_rss_mb": 153.9,
+     "cold_start_s": 0.878,
+     "import_s": 0.616,
+     "total_s": 0.872,
+     "items_per_s": 58.61,
+     "peak_rss_mb": 137.4,
      "errors": 0,
      "cold_start_runs": [
-      0.6,
-      0.584,
-      0.584
+      0.738,
+      0.878,
+      0.964
      ],
-     "one_file_peak_mb": 146.6
+     "one_file_peak_mb": 130.4
     },
     "score": {
      "grid_acc_pct": 84.7,
@@ -634,7 +630,7 @@
      "output_tokens": null,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "MarkItDown": {
     "install": {
@@ -644,18 +640,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.582,
-     "import_s": 0.542,
-     "total_s": 1.667,
-     "items_per_s": 13.34,
-     "peak_rss_mb": 162.6,
+     "cold_start_s": 0.678,
+     "import_s": 0.57,
+     "total_s": 1.577,
+     "items_per_s": 14.89,
+     "peak_rss_mb": 158.4,
      "errors": 0,
      "cold_start_runs": [
-      0.582,
-      0.591,
-      0.577
+      0.678,
+      0.757,
+      0.616
      ],
-     "one_file_peak_mb": 156.0
+     "one_file_peak_mb": 151.5
     },
     "score": {
      "grid_acc_pct": 12.3,
@@ -686,28 +682,28 @@
      "output_tokens": 5655,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "Docling": {
     "install": {
      "version": "2.158.0",
-     "install_mb": 1461.9,
+     "install_mb": 1461.6,
      "deps": 98
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 10.795,
-     "import_s": 2.586,
-     "total_s": 106.853,
-     "items_per_s": 0.14,
-     "peak_rss_mb": 1956.6,
+     "cold_start_s": 7.945,
+     "import_s": 2.579,
+     "total_s": 48.574,
+     "items_per_s": 0.33,
+     "peak_rss_mb": 1878.2,
      "errors": 0,
      "cold_start_runs": [
-      10.798,
-      10.702,
-      10.795
+      7.511,
+      7.945,
+      8.751
      ],
-     "one_file_peak_mb": 1143.6
+     "one_file_peak_mb": 1146.0
     },
     "score": {
      "grid_acc_pct": 83.3,
@@ -738,28 +734,28 @@
      "output_tokens": 6482,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "Unstructured hi_res": {
     "install": {
      "version": "0.27.39",
-     "install_mb": 2027.6,
+     "install_mb": 2027.3,
      "deps": 125
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 12.841,
-     "import_s": 2.507,
-     "total_s": 112.721,
-     "items_per_s": 0.14,
-     "peak_rss_mb": 1872.9,
+     "cold_start_s": 13.845,
+     "import_s": 2.428,
+     "total_s": 98.164,
+     "items_per_s": 0.16,
+     "peak_rss_mb": 1957.9,
      "errors": 0,
      "cold_start_runs": [
-      13.011,
-      12.754,
-      12.841
+      13.655,
+      18.496,
+      13.845
      ],
-     "one_file_peak_mb": 1646.1
+     "one_file_peak_mb": 1633.3
     },
     "score": {
      "grid_acc_pct": 5.2,
@@ -790,28 +786,28 @@
      "output_tokens": 7473,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    },
    "Unstructured fast": {
     "install": {
      "version": "0.27.39",
-     "install_mb": 2027.6,
+     "install_mb": 2027.3,
      "deps": 125
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 3.665,
-     "import_s": 2.511,
-     "total_s": 4.933,
-     "items_per_s": 6.19,
-     "peak_rss_mb": 619.1,
+     "cold_start_s": 3.463,
+     "import_s": 2.638,
+     "total_s": 5.318,
+     "items_per_s": 5.6,
+     "peak_rss_mb": 609.1,
      "errors": 0,
      "cold_start_runs": [
-      3.717,
-      3.665,
-      3.636
+      4.3,
+      3.463,
+      3.436
      ],
-     "one_file_peak_mb": 611.5
+     "one_file_peak_mb": 601.5
     },
     "score": {
      "grid_acc_pct": 0.0,
@@ -842,30 +838,30 @@
      "output_tokens": 5570,
      "errors": []
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:06"
    }
   },
   "html": {
    "doc2md-lite (TBT)": {
     "install": {
-     "version": "1.2.5",
-     "install_mb": 69.9,
-     "deps": 36
+     "version": "1.3.0",
+     "install_mb": 56.1,
+     "deps": 11
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.141,
+     "cold_start_s": 0.124,
      "import_s": 0.003,
-     "total_s": 0.19,
-     "items_per_s": 21.37,
-     "peak_rss_mb": 38.0,
+     "total_s": 0.16,
+     "items_per_s": 25.44,
+     "peak_rss_mb": 35.2,
      "errors": 0,
      "cold_start_runs": [
-      0.147,
-      0.139,
-      0.141
+      0.128,
+      0.124,
+      0.124
      ],
-     "one_file_peak_mb": 35.3
+     "one_file_peak_mb": 32.6
     },
     "score": {
      "grid_acc_pct": 99.4,
@@ -876,7 +872,7 @@
      "output_tokens": 7023,
      "token_reduction_pct": 85.4
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "html-table-lite (TBT)": {
     "install": {
@@ -886,24 +882,24 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.054,
-     "import_s": 0.034,
-     "total_s": 0.053,
-     "items_per_s": 212.78,
-     "peak_rss_mb": 23.0,
+     "cold_start_s": 0.055,
+     "import_s": 0.03,
+     "total_s": 0.044,
+     "items_per_s": 273.39,
+     "peak_rss_mb": 19.3,
      "errors": 0,
      "cold_start_runs": [
-      0.054,
-      0.054,
-      0.054
+      0.06,
+      0.05,
+      0.055
      ],
-     "one_file_peak_mb": 22.7
+     "one_file_peak_mb": 19.0
     },
     "score": {
      "grid_acc_pct": 100.0,
      "cell_f1": 1.0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "pandas.read_html": {
     "install": {
@@ -913,24 +909,24 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.229,
-     "import_s": 0.206,
-     "total_s": 0.226,
-     "items_per_s": 202.86,
-     "peak_rss_mb": 76.9,
+     "cold_start_s": 0.288,
+     "import_s": 0.251,
+     "total_s": 0.273,
+     "items_per_s": 177.72,
+     "peak_rss_mb": 72.5,
      "errors": 0,
      "cold_start_runs": [
-      0.228,
-      0.229,
-      0.23
+      0.318,
+      0.288,
+      0.286
      ],
-     "one_file_peak_mb": 74.9
+     "one_file_peak_mb": 70.8
     },
     "score": {
      "grid_acc_pct": 96.9,
      "cell_f1": 0.974
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "MarkItDown": {
     "install": {
@@ -940,18 +936,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.569,
-     "import_s": 0.536,
-     "total_s": 0.714,
-     "items_per_s": 22.38,
-     "peak_rss_mb": 157.7,
+     "cold_start_s": 0.692,
+     "import_s": 0.797,
+     "total_s": 0.983,
+     "items_per_s": 21.49,
+     "peak_rss_mb": 153.3,
      "errors": 0,
      "cold_start_runs": [
-      0.569,
-      0.57,
-      0.569
+      0.649,
+      0.692,
+      0.87
      ],
-     "one_file_peak_mb": 155.7
+     "one_file_peak_mb": 151.3
     },
     "score": {
      "grid_acc_pct": 99.5,
@@ -962,28 +958,28 @@
      "output_tokens": 10444,
      "token_reduction_pct": 78.3
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "Docling": {
     "install": {
      "version": "2.158.0",
-     "install_mb": 1461.9,
+     "install_mb": 1461.6,
      "deps": 98
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 2.582,
-     "import_s": 2.513,
-     "total_s": 2.868,
-     "items_per_s": 11.27,
-     "peak_rss_mb": 396.8,
+     "cold_start_s": 2.513,
+     "import_s": 2.41,
+     "total_s": 2.727,
+     "items_per_s": 12.63,
+     "peak_rss_mb": 378.4,
      "errors": 0,
      "cold_start_runs": [
-      2.582,
-      2.571,
-      2.586
+      2.39,
+      2.513,
+      2.561
      ],
-     "one_file_peak_mb": 392.0
+     "one_file_peak_mb": 373.5
     },
     "score": {
      "grid_acc_pct": 98.1,
@@ -994,28 +990,28 @@
      "output_tokens": 8518,
      "token_reduction_pct": 82.3
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "Unstructured": {
     "install": {
      "version": "0.27.39",
-     "install_mb": 2027.6,
+     "install_mb": 2027.3,
      "deps": 125
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 3.259,
-     "import_s": 2.417,
-     "total_s": 3.316,
-     "items_per_s": 4.45,
-     "peak_rss_mb": 478.9,
+     "cold_start_s": 3.529,
+     "import_s": 2.477,
+     "total_s": 3.389,
+     "items_per_s": 4.39,
+     "peak_rss_mb": 474.2,
      "errors": 0,
      "cold_start_runs": [
-      3.194,
-      3.271,
-      3.259
+      4.543,
+      3.529,
+      3.488
      ],
-     "one_file_peak_mb": 475.8
+     "one_file_peak_mb": 470.8
     },
     "score": {
      "grid_acc_pct": 99.3,
@@ -1026,7 +1022,7 @@
      "output_tokens": 13681,
      "token_reduction_pct": 71.5
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    },
    "BeautifulSoup get_text": {
     "install": {
@@ -1036,18 +1032,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.138,
-     "import_s": 0.118,
-     "total_s": 0.167,
-     "items_per_s": 81.56,
-     "peak_rss_mb": 37.7,
+     "cold_start_s": 0.125,
+     "import_s": 0.099,
+     "total_s": 0.142,
+     "items_per_s": 94.02,
+     "peak_rss_mb": 34.9,
      "errors": 0,
      "cold_start_runs": [
-      0.136,
-      0.138,
-      0.145
+      0.127,
+      0.125,
+      0.123
      ],
-     "one_file_peak_mb": 34.9
+     "one_file_peak_mb": 32.1
     },
     "score": {
      "grid_acc_pct": 0.0,
@@ -1058,90 +1054,90 @@
      "output_tokens": 8109,
      "token_reduction_pct": 83.1
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:13"
    }
   },
   "chunk": {
    "md-chunk-lite (TBT)": {
     "install": {
-     "version": "1.1.3",
-     "install_mb": 30.5,
-     "deps": 29
+     "version": "1.2.0",
+     "install_mb": 0.1,
+     "deps": 0
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.024,
+     "cold_start_s": 0.154,
      "import_s": 0.003,
-     "total_s": 0.007,
-     "items_per_s": 681.02,
-     "peak_rss_mb": 11.9,
+     "total_s": 0.158,
+     "items_per_s": 19.28,
+     "peak_rss_mb": 59.0,
      "errors": 0,
      "cold_start_runs": [
-      0.024,
-      0.024,
-      0.023
+      0.156,
+      0.146,
+      0.154
      ],
-     "one_file_peak_mb": 11.8
+     "one_file_peak_mb": 59.0
     },
     "score": {
-     "chunks": 102,
-     "tok_mean": 278.2,
-     "tok_max": 872,
-     "tok_std": 299.8,
-     "over_512_pct": 24.5,
-     "tiny_pct": 21.6,
+     "chunks": 89,
+     "tok_mean": 323.6,
+     "tok_max": 507,
+     "tok_std": 156.5,
+     "over_512_pct": 0.0,
+     "tiny_pct": 0.0,
      "broken_tables": 0,
      "broken_code": 0,
      "heading_kept_pct": 100.0,
      "coverage": 1.0,
-     "token_ratio": 1.014,
+     "token_ratio": 1.032,
      "docs": {
       "M1-guide.md": {
-       "chunks": 38,
-       "tok_mean": 262.8,
-       "tok_max": 864,
-       "tok_std": 293.7,
-       "over_budget": 9,
-       "tiny": 6,
+       "chunks": 31,
+       "tok_mean": 328.5,
+       "tok_max": 507,
+       "tok_std": 150.9,
+       "over_budget": 0,
+       "tiny": 0,
        "broken_tables": 0,
        "broken_code": 0,
-       "located": 38,
-       "with_heading": 38,
+       "located": 31,
+       "with_heading": 31,
        "coverage": 1.0,
-       "token_ratio": 1.013
+       "token_ratio": 1.033
       },
       "M2-guide.md": {
-       "chunks": 32,
-       "tok_mean": 279.6,
-       "tok_max": 870,
-       "tok_std": 293.8,
-       "over_budget": 7,
-       "tiny": 7,
+       "chunks": 29,
+       "tok_mean": 314.1,
+       "tok_max": 505,
+       "tok_std": 158.6,
+       "over_budget": 0,
+       "tiny": 0,
        "broken_tables": 0,
        "broken_code": 0,
-       "located": 32,
-       "with_heading": 32,
+       "located": 29,
+       "with_heading": 29,
        "coverage": 1.0,
-       "token_ratio": 1.014
+       "token_ratio": 1.032
       },
       "M3-guide.md": {
-       "chunks": 32,
-       "tok_mean": 292.3,
-       "tok_max": 872,
-       "tok_std": 311.9,
-       "over_budget": 9,
-       "tiny": 9,
+       "chunks": 29,
+       "tok_mean": 328.1,
+       "tok_max": 505,
+       "tok_std": 160.1,
+       "over_budget": 0,
+       "tiny": 0,
        "broken_tables": 0,
        "broken_code": 0,
-       "located": 32,
-       "with_heading": 32,
+       "located": 29,
+       "with_heading": 29,
        "coverage": 1.0,
-       "token_ratio": 1.014
+       "token_ratio": 1.031
       }
      },
      "files_failed": 0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "LangChain header+recursive (tiktoken)": {
     "install": {
@@ -1151,18 +1147,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.357,
-     "import_s": 0.327,
-     "total_s": 0.367,
-     "items_per_s": 74.21,
-     "peak_rss_mb": 87.9,
+     "cold_start_s": 0.358,
+     "import_s": 0.317,
+     "total_s": 0.355,
+     "items_per_s": 78.54,
+     "peak_rss_mb": 87.1,
      "errors": 0,
      "cold_start_runs": [
-      0.359,
-      0.357,
-      0.356
+      0.367,
+      0.358,
+      0.353
      ],
-     "one_file_peak_mb": 87.7
+     "one_file_peak_mb": 85.9
     },
     "score": {
      "chunks": 111,
@@ -1222,7 +1218,7 @@
      },
      "files_failed": 0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "LlamaIndex Markdown+Sentence": {
     "install": {
@@ -1232,18 +1228,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 2.013,
-     "import_s": 1.03,
-     "total_s": 2.033,
-     "items_per_s": 2.99,
-     "peak_rss_mb": 239.7,
+     "cold_start_s": 2.083,
+     "import_s": 1.04,
+     "total_s": 2.083,
+     "items_per_s": 2.88,
+     "peak_rss_mb": 232.9,
      "errors": 0,
      "cold_start_runs": [
-      2.032,
-      1.992,
-      2.013
+      2.083,
+      2.619,
+      2.031
      ],
-     "one_file_peak_mb": 239.7
+     "one_file_peak_mb": 232.9
     },
     "score": {
      "chunks": 111,
@@ -1303,28 +1299,28 @@
      },
      "files_failed": 0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "Docling HybridChunker": {
     "install": {
      "version": "2.158.0",
-     "install_mb": 1461.9,
+     "install_mb": 1461.6,
      "deps": 98
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 3.829,
-     "import_s": 3.555,
-     "total_s": 4.159,
-     "items_per_s": 4.97,
-     "peak_rss_mb": 468.4,
+     "cold_start_s": 3.806,
+     "import_s": 3.649,
+     "total_s": 4.242,
+     "items_per_s": 5.06,
+     "peak_rss_mb": 448.8,
      "errors": 0,
      "cold_start_runs": [
-      3.857,
-      3.815,
-      3.829
+      4.105,
+      3.806,
+      3.767
      ],
-     "one_file_peak_mb": 468.0
+     "one_file_peak_mb": 448.1
     },
     "score": {
      "chunks": 146,
@@ -1384,28 +1380,28 @@
      },
      "files_failed": 0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    },
    "Unstructured chunk_by_title": {
     "install": {
      "version": "0.27.39",
-     "install_mb": 2027.6,
+     "install_mb": 2027.3,
      "deps": 125
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 3.294,
-     "import_s": 2.523,
-     "total_s": 4.04,
-     "items_per_s": 1.98,
-     "peak_rss_mb": 454.2,
+     "cold_start_s": 3.126,
+     "import_s": 2.563,
+     "total_s": 3.95,
+     "items_per_s": 2.16,
+     "peak_rss_mb": 450.0,
      "errors": 0,
      "cold_start_runs": [
-      3.294,
-      3.407,
-      3.29
+      3.126,
+      3.089,
+      3.16
      ],
-     "one_file_peak_mb": 453.0
+     "one_file_peak_mb": 449.7
     },
     "score": {
      "chunks": 55,
@@ -1465,7 +1461,7 @@
      },
      "files_failed": 0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-16 00:01"
    }
   },
   "dedupe": {
@@ -1500,8 +1496,7 @@
       "space": "30/30"
      }
     },
-    "run_date": "2026-12-15 23:17",
-    "carried_over_from": "2026-12-15 23:17"
+    "run_date": "2026-12-15 23:17"
    },
    "pandas drop_duplicates (exact)": {
     "install": {
@@ -1511,18 +1506,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.226,
-     "import_s": 0.203,
-     "total_s": 0.205,
-     "items_per_s": 482.39,
-     "peak_rss_mb": 71.0,
+     "cold_start_s": 0.237,
+     "import_s": 0.205,
+     "total_s": 0.208,
+     "items_per_s": 408.69,
+     "peak_rss_mb": 66.8,
      "errors": 0,
      "cold_start_runs": [
-      0.226,
-      0.225,
-      0.228
+      0.237,
+      0.238,
+      0.226
      ],
-     "one_file_peak_mb": 71.0
+     "one_file_peak_mb": 67.0
     },
     "score": {
      "rows_in": 292,
@@ -1538,7 +1533,7 @@
       "space": "0/30"
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    },
    "pandas + email normalize": {
     "install": {
@@ -1548,18 +1543,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.224,
-     "import_s": 0.206,
-     "total_s": 0.209,
-     "items_per_s": 406.63,
-     "peak_rss_mb": 71.3,
+     "cold_start_s": 0.229,
+     "import_s": 0.218,
+     "total_s": 0.221,
+     "items_per_s": 269.51,
+     "peak_rss_mb": 67.1,
      "errors": 0,
      "cold_start_runs": [
-      0.224,
-      0.223,
-      0.227
+      0.22,
+      0.232,
+      0.229
      ],
-     "one_file_peak_mb": 71.2
+     "one_file_peak_mb": 67.2
     },
     "score": {
      "rows_in": 292,
@@ -1575,7 +1570,7 @@
       "space": "30/30"
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    },
    "recordlinkage (email+name+phone)": {
     "install": {
@@ -1585,18 +1580,18 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 1.217,
-     "import_s": 0.977,
-     "total_s": 1.202,
-     "items_per_s": 4.43,
-     "peak_rss_mb": 173.5,
+     "cold_start_s": 1.256,
+     "import_s": 1.023,
+     "total_s": 1.242,
+     "items_per_s": 4.56,
+     "peak_rss_mb": 166.2,
      "errors": 0,
      "cold_start_runs": [
-      1.204,
-      1.23,
-      1.217
+      1.244,
+      1.273,
+      1.256
      ],
-     "one_file_peak_mb": 173.6
+     "one_file_peak_mb": 166.2
     },
     "score": {
      "rows_in": 292,
@@ -1612,7 +1607,7 @@
       "space": "30/30"
      }
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    }
   },
   "phones": {
@@ -1624,25 +1619,25 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.04,
-     "import_s": 0.021,
-     "total_s": 0.052,
-     "items_per_s": 2905.15,
-     "peak_rss_mb": 14.7,
+     "cold_start_s": 0.038,
+     "import_s": 0.02,
+     "total_s": 0.035,
+     "items_per_s": 6153.62,
+     "peak_rss_mb": 15.4,
      "errors": 0,
      "cold_start_runs": [
+      0.038,
       0.04,
-      0.04,
-      0.041
+      0.038
      ],
-     "one_file_peak_mb": 13.8
+     "one_file_peak_mb": 15.1
     },
     "score": {
      "correct": 89,
      "cases": 89,
      "accuracy_pct": 100.0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    },
    "phonenumbers": {
     "install": {
@@ -1652,49 +1647,49 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.035,
+     "cold_start_s": 0.033,
      "import_s": 0.014,
-     "total_s": 0.027,
-     "items_per_s": 7143.38,
-     "peak_rss_mb": 12.7,
+     "total_s": 0.025,
+     "items_per_s": 7878.81,
+     "peak_rss_mb": 13.9,
      "errors": 0,
      "cold_start_runs": [
-      0.035,
-      0.035,
-      0.035
+      0.033,
+      0.033,
+      0.032
      ],
-     "one_file_peak_mb": 12.5
+     "one_file_peak_mb": 13.8
     },
     "score": {
      "correct": 89,
      "cases": 89,
      "accuracy_pct": 100.0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    },
    "regex digits": {
     "install": null,
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.019,
+     "cold_start_s": 0.018,
      "import_s": 0.0,
      "total_s": 0.0,
-     "items_per_s": 382345.11,
-     "peak_rss_mb": 11.0,
+     "items_per_s": 455741.93,
+     "peak_rss_mb": 12.2,
      "errors": 0,
      "cold_start_runs": [
+      0.018,
       0.019,
-      0.019,
-      0.018
+      0.017
      ],
-     "one_file_peak_mb": 11.0
+     "one_file_peak_mb": 12.2
     },
     "score": {
      "correct": 84,
      "cases": 89,
      "accuracy_pct": 94.4
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    }
   },
   "dates": {
@@ -1706,25 +1701,25 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.223,
-     "import_s": 0.203,
-     "total_s": 0.208,
-     "items_per_s": 12712.47,
-     "peak_rss_mb": 69.8,
+     "cold_start_s": 0.224,
+     "import_s": 0.2,
+     "total_s": 0.206,
+     "items_per_s": 11561.54,
+     "peak_rss_mb": 65.6,
      "errors": 0,
      "cold_start_runs": [
-      0.223,
-      0.223,
-      0.223
+      0.227,
+      0.224,
+      0.221
      ],
-     "one_file_peak_mb": 69.6
+     "one_file_peak_mb": 65.4
     },
     "score": {
      "correct": 70,
      "cases": 70,
      "accuracy_pct": 100.0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    },
    "dateutil.parser": {
     "install": {
@@ -1734,25 +1729,25 @@
     },
     "status": "ran",
     "perf": {
-     "cold_start_s": 0.047,
-     "import_s": 0.031,
-     "total_s": 0.033,
-     "items_per_s": 34319.65,
-     "peak_rss_mb": 17.3,
+     "cold_start_s": 0.049,
+     "import_s": 0.027,
+     "total_s": 0.029,
+     "items_per_s": 36844.24,
+     "peak_rss_mb": 17.6,
      "errors": 0,
      "cold_start_runs": [
-      0.047,
-      0.047,
-      0.047
+      0.048,
+      0.049,
+      0.049
      ],
-     "one_file_peak_mb": 17.3
+     "one_file_peak_mb": 17.6
     },
     "score": {
      "correct": 70,
      "cases": 70,
      "accuracy_pct": 100.0
     },
-    "run_date": "2026-12-16 00:03"
+    "run_date": "2026-12-15 23:17"
    }
   }
  }

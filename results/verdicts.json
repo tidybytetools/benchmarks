@@ -2,9 +2,9 @@
  {
   "section": "json",
   "metric": "Broken-JSON cases fixed exactly (type-safe), %",
-  "result": "tie",
+  "result": "win",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 92.5,
+  "tbt": 100.0,
   "best_other_tool": "json_repair",
   "best_other": 92.5
  },
@@ -13,70 +13,70 @@
   "metric": "Cold start, seconds",
   "result": "loss",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 0.042,
+  "tbt": 0.04,
   "best_other_tool": "demjson3 (non-strict)",
-  "best_other": 0.024
+  "best_other": 0.021
  },
  {
   "section": "json",
   "metric": "Peak memory, MB",
   "result": "loss",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 40.4,
+  "tbt": 46.8,
   "best_other_tool": "demjson3 (non-strict)",
-  "best_other": 35.2
+  "best_other": 36.8
  },
  {
   "section": "json",
   "metric": "2 MB file speed, MB/s",
-  "result": "loss",
+  "result": "win",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 1.02,
+  "tbt": 7.94,
   "best_other_tool": "json_repair",
-  "best_other": 2.29
+  "best_other": 2.47
  },
  {
   "section": "json",
   "metric": "Install size, MB",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 30.7,
+  "tbt": 0.2,
   "best_other_tool": "json_repair",
   "best_other": 0.2
  },
  {
   "section": "pdf",
   "metric": "PDF table cells in the right place, %",
-  "result": "loss",
-  "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 92.1,
+  "result": "tie",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 100.0,
   "best_other_tool": "PyMuPDF find_tables",
   "best_other": 100.0
  },
  {
   "section": "pdf",
   "metric": "PDF table cell F1",
-  "result": "loss",
-  "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 0.952,
+  "result": "tie",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 1.0,
   "best_other_tool": "PyMuPDF find_tables",
   "best_other": 1.0
  },
  {
   "section": "pdf",
   "metric": "Two-column reading order (1 = perfect)",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "doc2md-lite (TBT)",
-  "tbt": 0.6,
+  "tbt": 1.0,
   "best_other_tool": "Docling",
   "best_other": 1.0
  },
  {
   "section": "pdf",
   "metric": "Scanned page text found (0-1)",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "doc2md-lite (TBT)",
-  "tbt": 0.0,
+  "tbt": 1.0,
   "best_other_tool": "pymupdf4llm",
   "best_other": 1.0
  },
@@ -92,9 +92,9 @@
  {
   "section": "pdf",
   "metric": "Running headers/footers/watermarks left in",
-  "result": "loss",
-  "tbt_tool": "doc2md-lite --tables text (TBT)",
-  "tbt": 4,
+  "result": "win",
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 0,
   "best_other_tool": "Docling",
   "best_other": 3
  },
@@ -102,35 +102,35 @@
   "section": "pdf",
   "metric": "Cold start, seconds",
   "result": "tie",
-  "tbt_tool": "doc2md-lite --tables text (TBT)",
-  "tbt": 0.101,
+  "tbt_tool": "doc2md-lite (TBT)",
+  "tbt": 0.096,
   "best_other_tool": "pdfplumber",
-  "best_other": 0.102
+  "best_other": 0.096
  },
  {
   "section": "pdf",
   "metric": "Peak memory, MB",
-  "result": "tie",
+  "result": "loss",
   "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 62.7,
+  "tbt": 62.9,
   "best_other_tool": "pdfplumber",
-  "best_other": 62.8
+  "best_other": 59.7
  },
  {
   "section": "pdf",
   "metric": "Files per second",
   "result": "loss",
-  "tbt_tool": "doc2md-lite (TBT)",
-  "tbt": 21.87,
+  "tbt_tool": "pdf-table-pull-lite (TBT)",
+  "tbt": 22.09,
   "best_other_tool": "Camelot stream",
-  "best_other": 49.99
+  "best_other": 58.61
  },
  {
   "section": "pdf",
   "metric": "Install size, MB",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 69.3,
+  "tbt": 55.3,
   "best_other_tool": "pdfplumber",
   "best_other": 55.2
  },
@@ -175,18 +175,18 @@
   "metric": "Cold start, seconds",
   "result": "win",
   "tbt_tool": "html-table-lite (TBT)",
-  "tbt": 0.054,
+  "tbt": 0.055,
   "best_other_tool": "pandas.read_html",
-  "best_other": 0.229
+  "best_other": 0.288
  },
  {
   "section": "html",
   "metric": "Peak memory, MB",
   "result": "win",
   "tbt_tool": "html-table-lite (TBT)",
-  "tbt": 23.0,
+  "tbt": 19.3,
   "best_other_tool": "pandas.read_html",
-  "best_other": 76.9
+  "best_other": 72.5
  },
  {
   "section": "html",
@@ -200,9 +200,9 @@
  {
   "section": "chunk",
   "metric": "Chunks over the 512-token budget, %",
-  "result": "loss",
+  "result": "tie",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 24.5,
+  "tbt": 0.0,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
   "best_other": 0.0
  },
@@ -236,9 +236,9 @@
  {
   "section": "chunk",
   "metric": "Tiny chunks (<64 tokens), %",
-  "result": "loss",
+  "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 21.6,
+  "tbt": 0.0,
   "best_other_tool": "Unstructured chunk_by_title",
   "best_other": 3.6
  },
@@ -247,25 +247,25 @@
   "metric": "Cold start, seconds",
   "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 0.024,
+  "tbt": 0.154,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
-  "best_other": 0.357
+  "best_other": 0.358
  },
  {
   "section": "chunk",
   "metric": "Peak memory, MB",
   "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 11.9,
+  "tbt": 59.0,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
-  "best_other": 87.9
+  "best_other": 87.1
  },
  {
   "section": "chunk",
   "metric": "Install size, MB",
   "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 30.5,
+  "tbt": 0.1,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
   "best_other": 51.2
  },

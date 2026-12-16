@@ -133,13 +133,22 @@ def main():
         tk = pick(t, key=t.get); hk = pick(h, key=h.get)
         better = t[tk] == h[hk] and 'same' or (('better' if (t[tk] > h[hk]) == hib else 'worse'))
         md.append(f"- {NICE[sec]}: {label}: {fmt(t[tk])} ({tk}) vs {fmt(h[hk])} ({hk}): **{better}**")
+    core_p = os.path.join(ROOT, 'results', 'core-install.json')
+    if os.path.exists(core_p):
+        c = json.load(open(core_p)); cr = c['results']
+        md += ['', '### Scanned pages: with and without OCR', '',
+               'doc2md-lite 1.3.0 reads scanned pages only when an OCR engine is there: the optional `doc2md-lite[ocr]` extra (RapidOCR), or the tesseract program. The main run above shares an environment with Docling and Unstructured, which install RapidOCR, so its scanned-page score includes OCR.', '',
+               '| Setup | Scanned page text found (0-1) | Reading order | Header/footer left | PDF table cells right |', '|---|---|---|---|---|',
+               f"| Main run (RapidOCR present, so OCR is used) | {fmt(get(S['pdf'].get('doc2md-lite (TBT)', {}), 'score.text.scan_recall'))} | {fmt(get(S['pdf'].get('doc2md-lite (TBT)', {}), 'score.text.order'))} | {fmt(get(S['pdf'].get('doc2md-lite (TBT)', {}), 'score.text.boiler_hits'))} of 12 | {fmt(get(S['pdf'].get('doc2md-lite (TBT)', {}), 'score.grid_acc_pct'))}% |",
+               f"| Core install, no OCR engine, no tesseract ({', '.join(c['versions'][k] and k + ' ' + c['versions'][k] for k in c['versions'])}) | {cr['default (ocr=auto)']['scan_recall']} (page skipped and listed as scanned) | {cr['default (ocr=auto)']['order']} | {cr['default (ocr=auto)']['boiler_hits']} of 12 | {cr['doc2md-lite (auto)']['grid_acc_pct']}% |",
+               '', f"Core check: OCR packages present = {c['ocr_packages_present'] or 'none'}; tesseract on PATH = {c['tesseract_on_path']}. Details in [results/core-install.json](results/core-install.json). Re-run with `python -m bench.core_check`.", '']
     md += ['', 'What we plan to fix is in [GAPS.md](GAPS.md). Notes on fairness are in [METHOD.md](METHOD.md).', '', '## How to read the numbers', '',
            '- **Cold start**: a fresh process, from start until the first file is done (imports included). Model downloads happen in a warm-up run first and are not counted.',
            '- **Cold start** is the median of 3 fresh runs. **Peak MB**: the most memory the process used on the whole test set (VmHWM); **1-file MB** is the same for one small file. **Install MB / Deps**: size on disk of the package and everything it pulls in, and how many packages that is.',
            '- **Table grid %**: table cells with the right text in the right row and column. Merged cells may be blank or repeated. **Cell F1** checks cell text only, not position.',
            '- **Read order**: a two-column page; 1.0 means every paragraph came out in reading order.',
            '- **Scan text / CID text**: share of words found on an image-only page, and on a page whose font has no character map.',
-           '- **Chunking**: 512-token budget (cl100k). Character-based tools get 2,000 characters. A table piece "without column names" holds table cells but not the header.',
+           '- **Chunking**: 512-token budget (cl100k). Until Dec 15, 2026 md-chunk-lite counted characters and got 2,000 characters; from md-chunk-lite 1.2.0 it gets the same 512-token budget. A table piece "without column names" holds table cells but not the header.',
            '- **Exact %** for JSON: the repaired value equals the expected value with the same types ("123" stays a string, 123 stays a number).', '']
     for sec in S:
         md += [f'## {NICE.get(sec, sec)}', '', table_md(sec), '']

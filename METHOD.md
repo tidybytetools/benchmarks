@@ -12,7 +12,7 @@
 - **Synthetic files.** The PDFs are made with ReportLab and PyMuPDF. Real scans and real reports are messier. Tools trained on real documents (Docling, Unstructured hi_res) may do better on real files than here.
 - **Small corpus.** 11 PDFs with tables, 6 layout PDFs, 4 HTML pages, 3 long Markdown guides, 40 broken JSON cases, one 292-row contacts file. Small differences are noise; we call anything within 2% a tie.
 - **Truth choices.** A JSON stream cut right after a key (`{"a": 1, "b":`) counts `null` as the right value. Merged table cells may be blank or repeated. NDJSON input is scored as a list of documents.
-- **json-repair-lite uses json_repair inside.** Its repair quality matches json_repair by design. What it adds is the CLI, MCP server, NDJSON mode and reports.
+- **json-repair-lite uses json_repair inside.** Up to 1.0.3 its repair quality matched json_repair by design. From 1.1.0 it adds its own handling and scores higher (see RESULTS.md). What it adds is the CLI, MCP server, NDJSON mode and reports.
 - **phone-format-lite uses phonenumbers inside**, so their accuracy matches.
 - **dataset-merge-dedupe runs on Apify**, not locally. It needs an `APIFY_TOKEN`. Without one it shows "not run", or the last real result with its date. Its timing includes the network round trip.
 - **Unstructured hi_res tables.** In our runs the table model finds the tables but the cells come back empty (unstructured 0.27.39, unstructured-inference 1.6.19, tesseract 5.5). This may be an environment problem. A fix PR is welcome.

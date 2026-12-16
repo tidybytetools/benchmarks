@@ -34,3 +34,5 @@ uv pip install --python .venv/bin/python --index-strategy unsafe-best-match \
 The GitHub Action in `.github/workflows/benchmark.yml` re-runs everything every Monday and on demand, and commits the new results.
 
 MIT license. Found a mistake or an unfair setup? Open an issue. We would rather fix the test than win it.
+
+Charts and the page draft with inline SVG charts are rebuilt from results/results.json. See BENCHMARKS.md.

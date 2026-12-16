@@ -1,0 +1,14 @@
+{
+ "charts": [
+  "json-accuracy",
+  "json-speed",
+  "pdf-tables",
+  "pdf-cold-start",
+  "pdf-memory",
+  "html-token-cut",
+  "chunk-quality",
+  "chunk-cold-start",
+  "dedupe-left"
+ ],
+ "results_date_utc": "2026-12-16 00:42"
+}

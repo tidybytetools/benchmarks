@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Contact list: duplicates left" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Contact list: duplicates left (rows)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better; 292 rows, 160 real people. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dataset-merge-dedupe (TBT, Apify API)</text>
+<rect x="290" y="64" width="1.5" height="18" rx="3" fill="#2563eb"/>
+<text x="297.5" y="77" font-size="12" fill="#111827">0</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dedupe-contacts-lite (TBT)</text>
+<rect x="290" y="94" width="1.5" height="18" rx="3" fill="#2563eb"/>
+<text x="297.5" y="107" font-size="12" fill="#111827">0</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">recordlinkage (email+name+phone)</text>
+<rect x="290" y="124" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="137" font-size="12" fill="#111827">0</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pandas + email normalize</text>
+<rect x="290" y="154" width="11.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="307.5" y="167" font-size="12" fill="#111827">4</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">pandas drop_duplicates (exact)</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">132</text>
+</svg>

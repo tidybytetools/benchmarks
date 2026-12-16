@@ -185,6 +185,8 @@ def site(V, wins, losses, ties):
 </body></html>'''
     os.makedirs(os.path.join(ROOT, 'site-page'), exist_ok=True)
     open(os.path.join(ROOT, 'site-page', 'index.html'), 'w').write(page)
+    from bench import page as visual_page   # the page with inline SVG charts replaces the plain table page
+    visual_page.main()
 
 if __name__ == '__main__':
     main()

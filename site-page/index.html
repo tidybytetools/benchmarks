@@ -1,16 +1,251 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Benchmark: Tidy Byte Tools vs Docling, Unstructured, MarkItDown | Tidy Byte Tools</title>
-<meta name="description" content="Open, re-runnable benchmark. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain and json_repair on PDFs, HTML, broken JSON, chunking and CSVs. Wins and losses.">
+<meta name="description" content="Open benchmark with charts. Our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm, LangChain, json_repair and pandas. Wins and losses, every number from the results file.">
 <link rel="canonical" href="https://tidybytetools.com/benchmarks/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Tidy Byte Tools benchmark: our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm and more", "datePublished": "2026-12-16", "author": {"@type": "Organization", "name": "Tidy Byte Tools", "url": "https://tidybytetools.com"}, "isBasedOn": "https://github.com/tidybytetools/benchmarks", "about": ["PDF parsing", "JSON repair", "RAG chunking", "HTML to Markdown"]}</script>
-<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5}table{border-collapse:collapse;width:100%;margin:1rem 0}td,th{border:1px solid #ddd;padding:.4rem;text-align:left;vertical-align:top}small{color:#666}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Tidy Byte Tools benchmark: our free tools vs Docling, Unstructured, MarkItDown, pymupdf4llm and more", "datePublished": "2026-12-16", "author": {"@type": "Organization", "name": "Tidy Byte Tools", "url": "https://tidybytetools.com"}, "isBasedOn": "https://github.com/tidybytetools/benchmarks"}</script>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}figure{margin:1.2rem 0}svg{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.35rem;text-align:left}code,pre{background:#f3f4f6;padding:.1rem .3rem;border-radius:4px}pre{padding:.7rem;overflow:auto}</style>
 </head><body>
 <h1>Benchmark: where our tools win and where they lose</h1>
-<p>We run our free tools and the popular free ones on the same messy files and score each against the right answer. Every file is made by a script, so the right answer is known. Every result is shown, including our losses. Last run: 2026-12-16 00:42 UTC.</p>
-<p><b>12 wins, 4 losses, 17 ties.</b> Code, files and raw outputs: <a href="https://github.com/tidybytetools/benchmarks">github.com/tidybytetools/benchmarks</a>. It re-runs every week.</p>
-<h2>Where we win</h2><table><tr><th>Job</th><th>Measure</th><th>Tidy Byte Tools</th><th>Best other free tool</th></tr><tr><td>Broken JSON repair</td><td>Broken-JSON cases fixed exactly (type-safe), %</td><td><b>100</b> <small>json-repair-lite (TBT)</small></td><td>92.5 <small>json_repair</small></td></tr><tr><td>Broken JSON repair</td><td>2 MB file speed, MB/s</td><td><b>9.03</b> <small>json-repair-lite (TBT)</small></td><td>2.74 <small>json_repair</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Running headers/footers/watermarks left in</td><td><b>0</b> <small>doc2md-lite (TBT)</small></td><td>3 <small>Docling</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Token cut vs raw HTML, %</td><td><b>85.4</b> <small>doc2md-lite (TBT)</small></td><td>82.3 <small>Docling</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Cold start, seconds</td><td><b>0.05</b> <small>html-table-lite (TBT)</small></td><td>0.245 <small>pandas.read_html</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Peak memory, MB</td><td><b>23</b> <small>html-table-lite (TBT)</small></td><td>76.8 <small>pandas.read_html</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Install size, MB</td><td><b>0</b> <small>html-table-lite (TBT)</small></td><td>97.1 <small>pandas.read_html</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Code pieces cut without fences</td><td><b>0</b> <small>md-chunk-lite (TBT)</small></td><td>10 <small>LangChain header+recursive (tiktoken)</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Tiny chunks (&lt;64 tokens), %</td><td><b>0</b> <small>md-chunk-lite (TBT)</small></td><td>3.6 <small>Unstructured chunk_by_title</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Cold start, seconds</td><td><b>0.156</b> <small>md-chunk-lite (TBT)</small></td><td>0.354 <small>LangChain header+recursive (tiktoken)</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Peak memory, MB</td><td><b>60.9</b> <small>md-chunk-lite (TBT)</small></td><td>87.8 <small>LangChain header+recursive (tiktoken)</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Install size, MB</td><td><b>0.1</b> <small>md-chunk-lite (TBT)</small></td><td>51.2 <small>LangChain header+recursive (tiktoken)</small></td></tr></table>
-<h2>Where we lose</h2><table><tr><th>Job</th><th>Measure</th><th>Tidy Byte Tools</th><th>Best other free tool</th></tr><tr><td>Broken JSON repair</td><td>Cold start, seconds</td><td><b>0.051</b> <small>json-repair-lite (TBT)</small></td><td>0.021 <small>demjson3 (non-strict)</small></td></tr><tr><td>Broken JSON repair</td><td>Peak memory, MB</td><td><b>44.9</b> <small>json-repair-lite (TBT)</small></td><td>35.2 <small>demjson3 (non-strict)</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Peak memory, MB</td><td><b>66.1</b> <small>pdf-table-pull-lite (TBT)</small></td><td>62.8 <small>pdfplumber</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Files per second</td><td><b>24.8</b> <small>pdf-table-pull-lite (TBT)</small></td><td>59.7 <small>Camelot stream</small></td></tr></table>
-<h2>Ties</h2><table><tr><th>Job</th><th>Measure</th><th>Tidy Byte Tools</th><th>Best other free tool</th></tr><tr><td>Broken JSON repair</td><td>Install size, MB</td><td><b>0.2</b> <small>json-repair-lite (TBT)</small></td><td>0.2 <small>json_repair</small></td></tr><tr><td>PDF to Markdown and tables</td><td>PDF table cells in the right place, %</td><td><b>100</b> <small>doc2md-lite (TBT)</small></td><td>100 <small>PyMuPDF find_tables</small></td></tr><tr><td>PDF to Markdown and tables</td><td>PDF table cell F1</td><td><b>1</b> <small>doc2md-lite (TBT)</small></td><td>1 <small>PyMuPDF find_tables</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Two-column reading order (1 = perfect)</td><td><b>1</b> <small>doc2md-lite (TBT)</small></td><td>1 <small>Docling</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Scanned page text found (0-1)</td><td><b>1</b> <small>doc2md-lite (TBT)</small></td><td>1 <small>pymupdf4llm</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Broken-font (CID) page text found (0-1)</td><td><b>1</b> <small>doc2md-lite (TBT)</small></td><td>1 <small>pdfplumber</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Cold start, seconds</td><td><b>0.093</b> <small>pdf-table-pull-lite (TBT)</small></td><td>0.094 <small>pdfplumber</small></td></tr><tr><td>PDF to Markdown and tables</td><td>Install size, MB</td><td><b>55.3</b> <small>pdf-table-pull-lite (TBT)</small></td><td>55.2 <small>pdfplumber</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>HTML table cells in the right place, %</td><td><b>100</b> <small>html-table-lite (TBT)</small></td><td>99.5 <small>MarkItDown</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Article text kept (0-1)</td><td><b>1</b> <small>doc2md-lite (TBT)</small></td><td>1 <small>MarkItDown</small></td></tr><tr><td>Web page (HTML) to Markdown and tables</td><td>Page clutter kept (menus, cookie bar, footer)</td><td><b>0</b> <small>doc2md-lite (TBT)</small></td><td>0 <small>Unstructured</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Chunks over the 512-token budget, %</td><td><b>0</b> <small>md-chunk-lite (TBT)</small></td><td>0 <small>LangChain header+recursive (tiktoken)</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Table pieces that lost their column names</td><td><b>0</b> <small>md-chunk-lite (TBT)</small></td><td>0 <small>Unstructured chunk_by_title</small></td></tr><tr><td>Markdown chunking for RAG</td><td>Chunks that keep their heading, %</td><td><b>100</b> <small>md-chunk-lite (TBT)</small></td><td>100 <small>LangChain header+recursive (tiktoken)</small></td></tr><tr><td>CSV de-duplication (contacts)</td><td>Duplicates left</td><td><b>0</b> <small>dataset-merge-dedupe (TBT, Apify API)</small></td><td>0 <small>recordlinkage (email+name+phone)</small></td></tr><tr><td>CSV de-duplication (contacts)</td><td>Different people wrongly merged</td><td><b>1</b> <small>dataset-merge-dedupe (TBT, Apify API)</small></td><td>1 <small>recordlinkage (email+name+phone)</small></td></tr><tr><td>Phone number cleanup</td><td>Phone numbers right (E.164), %</td><td><b>100</b> <small>phone-format-lite (TBT)</small></td><td>100 <small>phonenumbers</small></td></tr></table>
-<p>Asking an LLM to do the same jobs: not run: no LLM API key in the environment.</p>
-<p>Full tables: <a href="https://github.com/tidybytetools/benchmarks/blob/main/RESULTS.md">RESULTS.md</a>. What we are fixing: <a href="https://github.com/tidybytetools/benchmarks/blob/main/GAPS.md">GAPS.md</a>.</p>
+<p>We run our free tools and popular free tools on the same messy files. Each file is made by a script, so we know the right answer. Every result is shown, wins and losses. Score so far: <b>12 wins, 4 losses, 17 ties</b>. Last run: 2026-12-16 00:42 UTC.</p>
+<h2>One line per job</h2><ul><li><b>Broken JSON repair:</b> Fixes 40/40 broken JSON cases exactly; json_repair fixes 37/40. 3.3 times faster on a 2 MB file.</li><li><b>PDF to Markdown and tables:</b> PDF tables: 100.0% of cells in the right place, vs 83.3% for Docling. Ties the best tool tested (PyMuPDF find_tables, 100.0%). doc2md-lite starts in 0.102 s, vs 9.578 s for Docling.</li><li><b>Web page to Markdown:</b> Web pages: cuts 85.4% of the tokens vs the raw HTML, more than Docling (82.3%).</li><li><b>Markdown chunking for RAG:</b> Chunking: never cuts a table or a code block (0 broken), and 0.0% of chunks go over 512 tokens. LangChain breaks 20 table pieces and 10 code pieces.</li><li><b>Contact list de-duplication:</b> <i>No headline: we do not beat the best other tool here.</i> dedupe-contacts-lite: 0 duplicates left, 1 wrong merge. recordlinkage: 0 left, 1 wrong merge. A tie.</li></ul>
+<h2>Where we lose</h2><p>We show these so you can pick the right tool, and so you can check us.</p><ul><li>Broken JSON repair: Cold start, seconds: <b>0.051</b> (json-repair-lite (TBT)) vs 0.021 (demjson3 (non-strict))</li><li>Broken JSON repair: Peak memory, MB: <b>44.9</b> (json-repair-lite (TBT)) vs 35.2 (demjson3 (non-strict))</li><li>PDF to Markdown and tables: Peak memory, MB: <b>66.1</b> (pdf-table-pull-lite (TBT)) vs 62.8 (pdfplumber)</li><li>PDF to Markdown and tables: Files per second: <b>24.8</b> (pdf-table-pull-lite (TBT)) vs 59.7 (Camelot stream)</li></ul>
+<h2>Scanned pages, with and without OCR</h2><p>doc2md-lite reads scanned pages only if an OCR engine is installed: the optional <code>doc2md-lite[ocr]</code> extra, or the tesseract program. With OCR it finds <b>1.0</b> of the words on our scanned page. In a plain install with no OCR engine and no tesseract it finds <b>0.0</b>: the page is skipped and listed as scanned.</p>
+<h2>Charts</h2>
+<p>Cost per 1,000 items is not shown. All local tools here are free to run, and the plain-AI (LLM) baseline was not run because no AI API key was available (not run: no LLM API key in the environment).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Broken JSON fixed exactly, with types kept" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="224" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Broken JSON fixed exactly, with types kept (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">40 broken-JSON cases. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">json-repair-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">100</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">json_repair</text>
+<rect x="290" y="94" width="351.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="647.5" y="107" font-size="12" fill="#111827">92.5</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">demjson3 (non-strict)</text>
+<rect x="290" y="124" width="133.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="429.0" y="137" font-size="12" fill="#111827">35</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">json.loads (no repair)</text>
+<rect x="290" y="154" width="38.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="334.0" y="167" font-size="12" fill="#111827">10</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Repairing a 2 MB JSON file" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="224" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Repairing a 2 MB JSON file (MB/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">json.loads (no repair)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">85.3</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">json-repair-lite (TBT)</text>
+<rect x="290" y="94" width="40.2" height="18" rx="3" fill="#2563eb"/>
+<text x="336.2" y="107" font-size="12" fill="#111827">9.03</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">json_repair</text>
+<rect x="290" y="124" width="12.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="308.2" y="137" font-size="12" fill="#111827">2.74</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">demjson3 (non-strict)</text>
+<rect x="290" y="154" width="2.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="298.0" y="167" font-size="12" fill="#111827">0.46</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF table cells in the right place" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="434" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF table cells in the right place (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">11 table PDFs. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">100</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
+<rect x="290" y="94" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="107" font-size="12" fill="#111827">100</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
+<rect x="290" y="124" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="137" font-size="12" fill="#111827">100</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
+<rect x="290" y="154" width="375.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="671.1" y="167" font-size="12" fill="#111827">98.7</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
+<rect x="290" y="184" width="321.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="617.9" y="197" font-size="12" fill="#111827">84.7</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="214" width="316.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="612.5" y="227" font-size="12" fill="#111827">83.3</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
+<rect x="290" y="244" width="297.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="593.2" y="257" font-size="12" fill="#111827">78.2</text>
+<text x="282" y="287" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
+<rect x="290" y="274" width="297.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="593.2" y="287" font-size="12" fill="#111827">78.2</text>
+<text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="304" width="46.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="342.7" y="317" font-size="12" fill="#111827">12.3</text>
+<text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
+<rect x="290" y="334" width="19.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="315.8" y="347" font-size="12" fill="#111827">5.2</text>
+<text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
+<rect x="290" y="364" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="377" font-size="12" fill="#111827">0</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF: cold start (fresh start to first file done)" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="434" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF: cold start (fresh start to first file done) (seconds)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
+<rect x="290" y="64" width="3.2" height="18" rx="3" fill="#2563eb"/>
+<text x="299.2" y="77" font-size="12" fill="#111827">0.093</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
+<rect x="290" y="94" width="3.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="299.2" y="107" font-size="12" fill="#111827">0.094</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="124" width="3.5" height="18" rx="3" fill="#2563eb"/>
+<text x="299.5" y="137" font-size="12" fill="#111827">0.102</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
+<rect x="290" y="154" width="17.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="313.9" y="167" font-size="12" fill="#111827">0.523</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="184" width="18.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="314.3" y="197" font-size="12" fill="#111827">0.534</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
+<rect x="290" y="214" width="18.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="314.9" y="227" font-size="12" fill="#111827">0.551</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
+<rect x="290" y="244" width="26.6" height="18" rx="3" fill="#9ca3af"/>
+<text x="322.6" y="257" font-size="12" fill="#111827">0.776</text>
+<text x="282" y="287" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
+<rect x="290" y="274" width="32.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="328.7" y="287" font-size="12" fill="#111827">0.955</text>
+<text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
+<rect x="290" y="304" width="124.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="420.5" y="317" font-size="12" fill="#111827">3.63</text>
+<text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="334" width="328.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="624.5" y="347" font-size="12" fill="#111827">9.58</text>
+<text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
+<rect x="290" y="364" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="377" font-size="12" fill="#111827">11.1</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF: peak memory" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="434" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF: peak memory (MB)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. doc2md-lite peak includes OCR loaded for the scan. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
+<rect x="290" y="64" width="12.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="308.7" y="77" font-size="12" fill="#111827">62.8</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
+<rect x="290" y="94" width="13.3" height="18" rx="3" fill="#2563eb"/>
+<text x="309.3" y="107" font-size="12" fill="#111827">66.1</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
+<rect x="290" y="124" width="31.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="327.1" y="137" font-size="12" fill="#111827">154</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="154" width="32.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="328.7" y="167" font-size="12" fill="#111827">162</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
+<rect x="290" y="184" width="61.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="357.1" y="197" font-size="12" fill="#111827">303</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
+<rect x="290" y="214" width="73.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="369.4" y="227" font-size="12" fill="#111827">363</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="244" width="124.8" height="18" rx="3" fill="#2563eb"/>
+<text x="420.8" y="257" font-size="12" fill="#111827">618</text>
+<text x="282" y="287" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
+<rect x="290" y="274" width="125.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="421.0" y="287" font-size="12" fill="#111827">619</text>
+<text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
+<rect x="290" y="304" width="125.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="421.2" y="317" font-size="12" fill="#111827">620</text>
+<text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="334" width="379.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="675.4" y="347" font-size="12" fill="#111827">1,879</text>
+<text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
+<rect x="290" y="364" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="377" font-size="12" fill="#111827">1,882</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Web pages: tokens saved vs the raw HTML" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Web pages: tokens saved vs the raw HTML (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher means fewer tokens sent to an AI. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">85.4</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">BeautifulSoup get_text</text>
+<rect x="290" y="94" width="369.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="665.8" y="107" font-size="12" fill="#111827">83.1</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="124" width="366.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="662.2" y="137" font-size="12" fill="#111827">82.3</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="154" width="348.4" height="18" rx="3" fill="#9ca3af"/>
+<text x="644.4" y="167" font-size="12" fill="#111827">78.3</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured</text>
+<rect x="290" y="184" width="318.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="614.1" y="197" font-size="12" fill="#111827">71.5</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: chunks over the 512-token budget" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: chunks over the 512-token budget (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="64" width="1.5" height="18" rx="3" fill="#2563eb"/>
+<text x="297.5" y="77" font-size="12" fill="#111827">0</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="94" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="107" font-size="12" fill="#111827">0</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="124" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="137" font-size="12" fill="#111827">0</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="154" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="167" font-size="12" fill="#111827">0</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">38.2</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: cold start" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: cold start (seconds)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="64" width="15.1" height="18" rx="3" fill="#2563eb"/>
+<text x="311.1" y="77" font-size="12" fill="#111827">0.156</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="94" width="34.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="330.3" y="107" font-size="12" fill="#111827">0.354</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="124" width="201.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="497.1" y="137" font-size="12" fill="#111827">2.08</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="154" width="314.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="610.7" y="167" font-size="12" fill="#111827">3.25</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">3.92</text>
+</svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Contact list: duplicates left" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Contact list: duplicates left (rows)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is better; 292 rows, 160 real people. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dataset-merge-dedupe (TBT, Apify API)</text>
+<rect x="290" y="64" width="1.5" height="18" rx="3" fill="#2563eb"/>
+<text x="297.5" y="77" font-size="12" fill="#111827">0</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dedupe-contacts-lite (TBT)</text>
+<rect x="290" y="94" width="1.5" height="18" rx="3" fill="#2563eb"/>
+<text x="297.5" y="107" font-size="12" fill="#111827">0</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">recordlinkage (email+name+phone)</text>
+<rect x="290" y="124" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="137" font-size="12" fill="#111827">0</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pandas + email normalize</text>
+<rect x="290" y="154" width="11.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="307.5" y="167" font-size="12" fill="#111827">4</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">pandas drop_duplicates (exact)</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">132</text>
+</svg></figure>
+<h2>How we tested</h2>
+<ul>
+<li><b>Files:</b> 40 broken-JSON cases plus a 2 MB file; 15 PDFs (ruled, borderless, merged-cell and multi-page tables, two columns, headers/footers/watermark, one scanned page, one font with no character map); 4 web pages full of menus and scripts; 3 long Markdown guides; a 292-row contacts list; 89 phone numbers; 70 dates. All made by scripts in <a href="https://github.com/tidybytetools/benchmarks/tree/main/gen">gen/</a>.</li>
+<li><b>Settings:</b> each tool runs with its default or recommended settings. Nothing is tuned per file.</li>
+<li><b>Timing:</b> each tool runs in a fresh process. Cold start is the median of 3 runs, from start to the first result.</li>
+<li><b>Machine:</b> Python 3.12.16, 2 CPUs, Linux-7.0.0-1020-azure-x86_64-with-glibc2.43. Date: 2026-12-16 00:42 UTC.</li>
+<li><b>Limits:</b> the files are made by code, so real documents can be harder. See <a href="https://github.com/tidybytetools/benchmarks/blob/main/METHOD.md">METHOD.md</a>.</li>
+</ul>
+<h3>Versions</h3><table><tr><th>Job</th><th>Tool</th><th>Version</th><th>Status</th></tr><tr><td>json</td><td>json-repair-lite (TBT)</td><td>1.1.0</td><td>ran</td></tr><tr><td>json</td><td>json_repair</td><td>0.64.10</td><td>ran</td></tr><tr><td>json</td><td>demjson3 (non-strict)</td><td>3.0.6</td><td>ran</td></tr><tr><td>json</td><td>json.loads (no repair)</td><td>-</td><td>ran</td></tr><tr><td>pdf</td><td>doc2md-lite (TBT)</td><td>1.3.0</td><td>ran</td></tr><tr><td>pdf</td><td>doc2md-lite --tables text (TBT)</td><td>1.3.0</td><td>ran</td></tr><tr><td>pdf</td><td>pdf-table-pull-lite (TBT)</td><td>1.4.0</td><td>ran</td></tr><tr><td>pdf</td><td>pymupdf4llm</td><td>2.2</td><td>ran</td></tr><tr><td>pdf</td><td>PyMuPDF find_tables</td><td>2.2</td><td>ran</td></tr><tr><td>pdf</td><td>pdfplumber</td><td>0.11.11</td><td>ran</td></tr><tr><td>pdf</td><td>Camelot lattice</td><td>2.2.0</td><td>ran</td></tr><tr><td>pdf</td><td>Camelot stream</td><td>2.2.0</td><td>ran</td></tr><tr><td>pdf</td><td>MarkItDown</td><td>0.1.10</td><td>ran</td></tr><tr><td>pdf</td><td>Docling</td><td>2.158.0</td><td>ran</td></tr><tr><td>pdf</td><td>Unstructured hi_res</td><td>0.27.39</td><td>ran</td></tr><tr><td>pdf</td><td>Unstructured fast</td><td>0.27.39</td><td>ran</td></tr><tr><td>html</td><td>doc2md-lite (TBT)</td><td>1.3.0</td><td>ran</td></tr><tr><td>html</td><td>html-table-lite (TBT)</td><td>1.0.0</td><td>ran</td></tr><tr><td>html</td><td>pandas.read_html</td><td>3.1.2</td><td>ran</td></tr><tr><td>html</td><td>MarkItDown</td><td>0.1.10</td><td>ran</td></tr><tr><td>html</td><td>Docling</td><td>2.158.0</td><td>ran</td></tr><tr><td>html</td><td>Unstructured</td><td>0.27.39</td><td>ran</td></tr><tr><td>html</td><td>BeautifulSoup get_text</td><td>4.15.0</td><td>ran</td></tr><tr><td>chunk</td><td>md-chunk-lite (TBT)</td><td>1.2.0</td><td>ran</td></tr><tr><td>chunk</td><td>LangChain header+recursive (tiktoken)</td><td>1.2.0</td><td>ran</td></tr><tr><td>chunk</td><td>LlamaIndex Markdown+Sentence</td><td>0.14.26</td><td>ran</td></tr><tr><td>chunk</td><td>Docling HybridChunker</td><td>2.158.0</td><td>ran</td></tr><tr><td>chunk</td><td>Unstructured chunk_by_title</td><td>0.27.39</td><td>ran</td></tr><tr><td>dedupe</td><td>dataset-merge-dedupe (TBT, Apify API)</td><td>-</td><td>ran</td></tr><tr><td>dedupe</td><td>dedupe-contacts-lite (TBT)</td><td>1.0.0</td><td>ran</td></tr><tr><td>dedupe</td><td>pandas drop_duplicates (exact)</td><td>3.1.2</td><td>ran</td></tr><tr><td>dedupe</td><td>pandas + email normalize</td><td>3.1.2</td><td>ran</td></tr><tr><td>dedupe</td><td>recordlinkage (email+name+phone)</td><td>0.14</td><td>ran</td></tr><tr><td>phones</td><td>phone-format-lite (TBT)</td><td>1.0.0</td><td>ran</td></tr><tr><td>phones</td><td>phonenumbers</td><td>9.0.45</td><td>ran</td></tr><tr><td>phones</td><td>regex digits</td><td>-</td><td>ran</td></tr><tr><td>dates</td><td>pandas to_datetime(mixed)</td><td>3.1.2</td><td>ran</td></tr><tr><td>dates</td><td>dateutil.parser</td><td>4.0.0</td><td>ran</td></tr></table>
+<h3>Run it yourself</h3>
+<pre>git clone https://github.com/tidybytetools/benchmarks &amp;&amp; cd benchmarks
+sudo apt-get install -y tesseract-ocr
+uv venv .venv --python 3.12
+uv pip install --python .venv/bin/python --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock.txt
+.venv/bin/python -m bench.run &amp;&amp; .venv/bin/python -m bench.report &amp;&amp; .venv/bin/python -m bench.charts &amp;&amp; .venv/bin/python -m bench.page</pre>
+<p>Code, files and raw outputs: <a href="https://github.com/tidybytetools/benchmarks">github.com/tidybytetools/benchmarks</a>.</p>
 </body></html>

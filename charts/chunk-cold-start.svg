@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-label="Chunking: cold start" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="254" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: cold start (seconds)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">lower is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
+<rect x="290" y="64" width="15.1" height="18" rx="3" fill="#2563eb"/>
+<text x="311.1" y="77" font-size="12" fill="#111827">0.156</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
+<rect x="290" y="94" width="34.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="330.3" y="107" font-size="12" fill="#111827">0.354</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
+<rect x="290" y="124" width="201.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="497.1" y="137" font-size="12" fill="#111827">2.08</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
+<rect x="290" y="154" width="314.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="610.7" y="167" font-size="12" fill="#111827">3.25</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
+<rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="197" font-size="12" fill="#111827">3.92</text>
+</svg>

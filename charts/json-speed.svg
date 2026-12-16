@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-label="Repairing a 2 MB JSON file" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="224" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Repairing a 2 MB JSON file (MB/s)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">higher is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827">json.loads (no repair)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">85.3</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">json-repair-lite (TBT)</text>
+<rect x="290" y="94" width="40.2" height="18" rx="3" fill="#2563eb"/>
+<text x="336.2" y="107" font-size="12" fill="#111827">9.03</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">json_repair</text>
+<rect x="290" y="124" width="12.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="308.2" y="137" font-size="12" fill="#111827">2.74</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">demjson3 (non-strict)</text>
+<rect x="290" y="154" width="2.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="298.0" y="167" font-size="12" fill="#111827">0.46</text>
+</svg>

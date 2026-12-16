@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="PDF table cells in the right place" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="760" height="434" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#111827">PDF table cells in the right place (%)</text>
+<text x="16" y="47" font-size="12" fill="#4b5563">11 table PDFs. Blue = Tidy Byte Tools. Source: results/results.json</text>
+<text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
+<rect x="290" y="64" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="77" font-size="12" fill="#111827">100</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
+<rect x="290" y="94" width="380.0" height="18" rx="3" fill="#2563eb"/>
+<text x="676.0" y="107" font-size="12" fill="#111827">100</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
+<rect x="290" y="124" width="380.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="676.0" y="137" font-size="12" fill="#111827">100</text>
+<text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
+<rect x="290" y="154" width="375.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="671.1" y="167" font-size="12" fill="#111827">98.7</text>
+<text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
+<rect x="290" y="184" width="321.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="617.9" y="197" font-size="12" fill="#111827">84.7</text>
+<text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Docling</text>
+<rect x="290" y="214" width="316.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="612.5" y="227" font-size="12" fill="#111827">83.3</text>
+<text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
+<rect x="290" y="244" width="297.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="593.2" y="257" font-size="12" fill="#111827">78.2</text>
+<text x="282" y="287" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
+<rect x="290" y="274" width="297.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="593.2" y="287" font-size="12" fill="#111827">78.2</text>
+<text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
+<rect x="290" y="304" width="46.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="342.7" y="317" font-size="12" fill="#111827">12.3</text>
+<text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
+<rect x="290" y="334" width="19.8" height="18" rx="3" fill="#9ca3af"/>
+<text x="315.8" y="347" font-size="12" fill="#111827">5.2</text>
+<text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
+<rect x="290" y="364" width="1.5" height="18" rx="3" fill="#9ca3af"/>
+<text x="297.5" y="377" font-size="12" fill="#111827">0</text>
+</svg>

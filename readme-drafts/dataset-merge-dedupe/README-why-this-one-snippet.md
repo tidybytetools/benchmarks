@@ -8,4 +8,4 @@ This actor runs in the cloud, so its speed and memory are not compared with loca
 
 ![dedupe-left](benchmarks/dedupe-left.png)
 
-Full numbers, charts, losses and how to rerun it: [BENCHMARKS.md](BENCHMARKS.md). Benchmark run: 2026-12-16 00:42 UTC.
+Full numbers, charts, losses and how to rerun it: [BENCHMARKS.md](BENCHMARKS.md). Benchmark run: 2026-12-21 17:01 UTC.

@@ -6,4 +6,4 @@ Chunking: never cuts a table or a code block (0 broken), and 0.0% of chunks go o
 
 ![chunk-quality](benchmarks/chunk-quality.png)
 
-Full numbers, charts, losses and how to rerun it: [BENCHMARKS.md](BENCHMARKS.md). Benchmark run: 2026-12-16 00:42 UTC.
+Full numbers, charts, losses and how to rerun it: [BENCHMARKS.md](BENCHMARKS.md). Benchmark run: 2026-12-21 17:01 UTC.

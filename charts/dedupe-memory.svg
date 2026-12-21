@@ -4,14 +4,14 @@
 <text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
 <text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">dedupe-contacts-lite (TBT)</text>
 <rect x="290" y="64" width="33.5" height="18" rx="3" fill="#2563eb"/>
-<text x="329.5" y="77" font-size="12" fill="#111827">15.3</text>
-<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pandas drop_duplicates (exact)</text>
-<rect x="290" y="94" width="154.8" height="18" rx="3" fill="#9ca3af"/>
-<text x="450.8" y="107" font-size="12" fill="#111827">70.8</text>
-<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">pandas + email normalize</text>
-<rect x="290" y="124" width="155.7" height="18" rx="3" fill="#9ca3af"/>
-<text x="451.7" y="137" font-size="12" fill="#111827">71.2</text>
+<text x="329.5" y="77" font-size="12" fill="#111827">15.2</text>
+<text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pandas + email normalize</text>
+<rect x="290" y="94" width="156.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="452.0" y="107" font-size="12" fill="#111827">70.8</text>
+<text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">pandas drop_duplicates (exact)</text>
+<rect x="290" y="124" width="156.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="452.2" y="137" font-size="12" fill="#111827">70.9</text>
 <text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">recordlinkage (email+name+phone)</text>
 <rect x="290" y="154" width="380.0" height="18" rx="3" fill="#9ca3af"/>
-<text x="676.0" y="167" font-size="12" fill="#111827">174</text>
+<text x="676.0" y="167" font-size="12" fill="#111827">172</text>
 </svg>

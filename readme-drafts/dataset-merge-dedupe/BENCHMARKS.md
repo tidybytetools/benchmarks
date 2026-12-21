@@ -1,6 +1,6 @@
 # Benchmarks for dataset-merge-dedupe
 
-These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-16 00:42 UTC. Every number here comes from results/results.json in that repo.
+These results come from our benchmark: https://github.com/tidybytetools/benchmarks. Last run: 2026-12-21 17:01 UTC. Every number here comes from results/results.json in that repo.
 
 - **Contact list de-duplication:** No headline, because we do not beat the best other tool here. dedupe-contacts-lite: 0 duplicates left, 1 wrong merge. recordlinkage: 0 left, 1 wrong merge. A tie.
 
@@ -17,10 +17,10 @@ These results come from our benchmark: https://github.com/tidybytetools/benchmar
 | Tool | Rows kept | True unique | Dupes left | People lost | Caught by kind | Cold start s | Peak MB | Install MB | Version |
 |---|---|---|---|---|---|---|---|---|---|
 | **dataset-merge-dedupe (TBT, Apify API)** | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 5.38 | 22.3 | - | - |
-| **dedupe-contacts-lite (TBT)** | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 0.049 | 15.3 | 0 | 1.0.0 |
-| pandas drop_duplicates (exact) | 292 | 160 | 132 | 0 | case 0/39, gmail 0/4, name 0/30, phone 0/29, space 0/30 | 0.229 | 70.8 | 97.1 | 3.1.2 |
-| pandas + email normalize | 158 | 160 | 4 | 6 | case 38/39, gmail 2/4, name 30/30, phone 28/29, space 30/30 | 0.23 | 71.2 | 97.1 | 3.1.2 |
-| recordlinkage (email+name+phone) | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 1.18 | 173.8 | 250.2 | 0.14 |
+| **dedupe-contacts-lite (TBT)** | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 0.036 | 15.2 | 0 | 1.0.0 |
+| pandas drop_duplicates (exact) | 292 | 160 | 132 | 0 | case 0/39, gmail 0/4, name 0/30, phone 0/29, space 0/30 | 0.18 | 70.9 | 97.1 | 3.1.2 |
+| pandas + email normalize | 158 | 160 | 4 | 6 | case 38/39, gmail 2/4, name 30/30, phone 28/29, space 30/30 | 0.176 | 70.8 | 97.1 | 3.1.2 |
+| recordlinkage (email+name+phone) | 159 | 160 | 0 | 1 | case 38/39, gmail 4/4, name 30/30, phone 28/29, space 30/30 | 0.93 | 172.5 | 250.2 | 0.14 |
 
 ## Run it yourself
 

@@ -4,35 +4,35 @@
 <text x="16" y="47" font-size="12" fill="#4b5563">lower is faster. Blue = Tidy Byte Tools. Source: results/results.json</text>
 <text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">pdf-table-pull-lite (TBT)</text>
 <rect x="290" y="64" width="3.2" height="18" rx="3" fill="#2563eb"/>
-<text x="299.2" y="77" font-size="12" fill="#111827">0.093</text>
+<text x="299.2" y="77" font-size="12" fill="#111827">0.075</text>
 <text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">pdfplumber</text>
-<rect x="290" y="94" width="3.2" height="18" rx="3" fill="#9ca3af"/>
-<text x="299.2" y="107" font-size="12" fill="#111827">0.094</text>
+<rect x="290" y="94" width="3.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="299.3" y="107" font-size="12" fill="#111827">0.076</text>
 <text x="282" y="137" font-size="13" text-anchor="end" fill="#111827" font-weight="600">doc2md-lite (TBT)</text>
-<rect x="290" y="124" width="3.5" height="18" rx="3" fill="#2563eb"/>
-<text x="299.5" y="137" font-size="12" fill="#111827">0.102</text>
+<rect x="290" y="124" width="3.3" height="18" rx="3" fill="#2563eb"/>
+<text x="299.3" y="137" font-size="12" fill="#111827">0.078</text>
 <text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">PyMuPDF find_tables</text>
-<rect x="290" y="154" width="17.9" height="18" rx="3" fill="#9ca3af"/>
-<text x="313.9" y="167" font-size="12" fill="#111827">0.523</text>
+<rect x="290" y="154" width="17.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="313.7" y="167" font-size="12" fill="#111827">0.412</text>
 <text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">MarkItDown</text>
-<rect x="290" y="184" width="18.3" height="18" rx="3" fill="#9ca3af"/>
-<text x="314.3" y="197" font-size="12" fill="#111827">0.534</text>
+<rect x="290" y="184" width="18.7" height="18" rx="3" fill="#9ca3af"/>
+<text x="314.7" y="197" font-size="12" fill="#111827">0.436</text>
 <text x="282" y="227" font-size="13" text-anchor="end" fill="#111827">Camelot stream</text>
-<rect x="290" y="214" width="18.9" height="18" rx="3" fill="#9ca3af"/>
-<text x="314.9" y="227" font-size="12" fill="#111827">0.551</text>
+<rect x="290" y="214" width="19.1" height="18" rx="3" fill="#9ca3af"/>
+<text x="315.1" y="227" font-size="12" fill="#111827">0.445</text>
 <text x="282" y="257" font-size="13" text-anchor="end" fill="#111827">Camelot lattice</text>
-<rect x="290" y="244" width="26.6" height="18" rx="3" fill="#9ca3af"/>
-<text x="322.6" y="257" font-size="12" fill="#111827">0.776</text>
+<rect x="290" y="244" width="26.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="322.9" y="257" font-size="12" fill="#111827">0.627</text>
 <text x="282" y="287" font-size="13" text-anchor="end" fill="#111827">pymupdf4llm</text>
-<rect x="290" y="274" width="32.7" height="18" rx="3" fill="#9ca3af"/>
-<text x="328.7" y="287" font-size="12" fill="#111827">0.955</text>
+<rect x="290" y="274" width="32.3" height="18" rx="3" fill="#9ca3af"/>
+<text x="328.3" y="287" font-size="12" fill="#111827">0.753</text>
 <text x="282" y="317" font-size="13" text-anchor="end" fill="#111827">Unstructured fast</text>
-<rect x="290" y="304" width="124.5" height="18" rx="3" fill="#9ca3af"/>
-<text x="420.5" y="317" font-size="12" fill="#111827">3.63</text>
+<rect x="290" y="304" width="120.9" height="18" rx="3" fill="#9ca3af"/>
+<text x="416.9" y="317" font-size="12" fill="#111827">2.82</text>
 <text x="282" y="347" font-size="13" text-anchor="end" fill="#111827">Docling</text>
-<rect x="290" y="334" width="328.5" height="18" rx="3" fill="#9ca3af"/>
-<text x="624.5" y="347" font-size="12" fill="#111827">9.58</text>
+<rect x="290" y="334" width="342.6" height="18" rx="3" fill="#9ca3af"/>
+<text x="638.6" y="347" font-size="12" fill="#111827">7.99</text>
 <text x="282" y="377" font-size="13" text-anchor="end" fill="#111827">Unstructured hi_res</text>
 <rect x="290" y="364" width="380.0" height="18" rx="3" fill="#9ca3af"/>
-<text x="676.0" y="377" font-size="12" fill="#111827">11.1</text>
+<text x="676.0" y="377" font-size="12" fill="#111827">8.86</text>
 </svg>

@@ -3,17 +3,17 @@
 <text x="16" y="28" font-size="17" font-weight="600" fill="#111827">Chunking: peak memory (MB)</text>
 <text x="16" y="47" font-size="12" fill="#4b5563">lower is better. Blue = Tidy Byte Tools. Source: results/results.json</text>
 <text x="282" y="77" font-size="13" text-anchor="end" fill="#111827" font-weight="600">md-chunk-lite (TBT)</text>
-<rect x="290" y="64" width="49.4" height="18" rx="3" fill="#2563eb"/>
-<text x="345.4" y="77" font-size="12" fill="#111827">60.9</text>
+<rect x="290" y="64" width="49.3" height="18" rx="3" fill="#2563eb"/>
+<text x="345.3" y="77" font-size="12" fill="#111827">60.8</text>
 <text x="282" y="107" font-size="13" text-anchor="end" fill="#111827">LangChain header+recursive (tiktoken)</text>
 <rect x="290" y="94" width="71.2" height="18" rx="3" fill="#9ca3af"/>
 <text x="367.2" y="107" font-size="12" fill="#111827">87.8</text>
 <text x="282" y="137" font-size="13" text-anchor="end" fill="#111827">LlamaIndex Markdown+Sentence</text>
-<rect x="290" y="124" width="194.6" height="18" rx="3" fill="#9ca3af"/>
-<text x="490.6" y="137" font-size="12" fill="#111827">240</text>
+<rect x="290" y="124" width="194.2" height="18" rx="3" fill="#9ca3af"/>
+<text x="490.2" y="137" font-size="12" fill="#111827">239</text>
 <text x="282" y="167" font-size="13" text-anchor="end" fill="#111827">Unstructured chunk_by_title</text>
-<rect x="290" y="154" width="368.3" height="18" rx="3" fill="#9ca3af"/>
-<text x="664.3" y="167" font-size="12" fill="#111827">454</text>
+<rect x="290" y="154" width="371.0" height="18" rx="3" fill="#9ca3af"/>
+<text x="667.0" y="167" font-size="12" fill="#111827">457</text>
 <text x="282" y="197" font-size="13" text-anchor="end" fill="#111827">Docling HybridChunker</text>
 <rect x="290" y="184" width="380.0" height="18" rx="3" fill="#9ca3af"/>
 <text x="676.0" y="197" font-size="12" fill="#111827">468</text>

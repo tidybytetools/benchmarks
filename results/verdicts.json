@@ -13,16 +13,16 @@
   "metric": "Cold start, seconds",
   "result": "loss",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 0.051,
+  "tbt": 0.048,
   "best_other_tool": "demjson3 (non-strict)",
-  "best_other": 0.021
+  "best_other": 0.017
  },
  {
   "section": "json",
   "metric": "Peak memory, MB",
   "result": "loss",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 44.9,
+  "tbt": 45.0,
   "best_other_tool": "demjson3 (non-strict)",
   "best_other": 35.2
  },
@@ -31,9 +31,9 @@
   "metric": "2 MB file speed, MB/s",
   "result": "win",
   "tbt_tool": "json-repair-lite (TBT)",
-  "tbt": 9.03,
+  "tbt": 10.6,
   "best_other_tool": "json_repair",
-  "best_other": 2.74
+  "best_other": 3.33
  },
  {
   "section": "json",
@@ -103,9 +103,9 @@
   "metric": "Cold start, seconds",
   "result": "tie",
   "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 0.093,
+  "tbt": 0.075,
   "best_other_tool": "pdfplumber",
-  "best_other": 0.094
+  "best_other": 0.076
  },
  {
   "section": "pdf",
@@ -114,16 +114,16 @@
   "tbt_tool": "pdf-table-pull-lite (TBT)",
   "tbt": 66.1,
   "best_other_tool": "pdfplumber",
-  "best_other": 62.8
+  "best_other": 62.7
  },
  {
   "section": "pdf",
   "metric": "Files per second",
   "result": "loss",
   "tbt_tool": "pdf-table-pull-lite (TBT)",
-  "tbt": 24.76,
+  "tbt": 31.68,
   "best_other_tool": "Camelot stream",
-  "best_other": 59.72
+  "best_other": 72.29
  },
  {
   "section": "pdf",
@@ -175,9 +175,9 @@
   "metric": "Cold start, seconds",
   "result": "win",
   "tbt_tool": "html-table-lite (TBT)",
-  "tbt": 0.05,
+  "tbt": 0.041,
   "best_other_tool": "pandas.read_html",
-  "best_other": 0.245
+  "best_other": 0.179
  },
  {
   "section": "html",
@@ -186,7 +186,7 @@
   "tbt_tool": "html-table-lite (TBT)",
   "tbt": 23.0,
   "best_other_tool": "pandas.read_html",
-  "best_other": 76.8
+  "best_other": 76.6
  },
  {
   "section": "html",
@@ -247,16 +247,16 @@
   "metric": "Cold start, seconds",
   "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 0.156,
+  "tbt": 0.119,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
-  "best_other": 0.354
+  "best_other": 0.275
  },
  {
   "section": "chunk",
   "metric": "Peak memory, MB",
   "result": "win",
   "tbt_tool": "md-chunk-lite (TBT)",
-  "tbt": 60.9,
+  "tbt": 60.8,
   "best_other_tool": "LangChain header+recursive (tiktoken)",
   "best_other": 87.8
  },

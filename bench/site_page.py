@@ -93,8 +93,9 @@ def build(site):
     </ul>
     <h3>Versions</h3><table><tr><th>Job</th><th>Tool</th><th>Version</th><th>Status</th></tr>VERS</table>
     <h3>Run it yourself</h3>
-    <p>Anyone can rerun the test with one command after the setup steps. The code, the test files and every tool's raw output are kept in our benchmark repository, and a GitHub Action reruns it every Monday.</p>
-    <pre>sudo apt-get install -y tesseract-ocr
+    <p>Anyone can rerun the test with one command after the setup steps. The code, the test files and every tool's raw output are in our public benchmark repository (<a href="https://github.com/tidybytetools/benchmarks">github.com/tidybytetools/benchmarks</a>), and a GitHub Action reruns it every Monday.</p>
+    <pre>git clone https://github.com/tidybytetools/benchmarks &amp;&amp; cd benchmarks
+sudo apt-get install -y tesseract-ocr
 uv venv .venv --python 3.12
 uv pip install --python .venv/bin/python --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock.txt
 .venv/bin/python -m bench.run &amp;&amp; .venv/bin/python -m bench.report &amp;&amp; .venv/bin/python -m bench.charts</pre>
